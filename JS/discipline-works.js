@@ -4,7 +4,7 @@
             { type: "image", src: "../img/chon/drawing1.png", title: "My First Artwork", artist: "ชอน", href: "../page/drawingdetail.html?id=01" },
             { type: "image", src: "../img/sunya/Drawing/draw2.jpg", title: "Second Artwork", artist: "ซันย่า", href: "../page/drawingdetail.html?id=02" },
             { type: "image", src: "../img/tan/pic/drawing/Box.jpg", title: "Seventeenth Artwork", artist: "ตาล", href: "../page/drawingdetail.html?id=17" },
-            { type: "image", src: "../img/per/drawing/3DGeometry.jpg", title: "Nineteenth Artwork", artist: "เป้อ", href: "../page/drawingdetail.html?id=19" }
+            { type: "image", src: "../img/per/Drawing/3DGeometry.jpg", title: "Nineteenth Artwork", artist: "ซุปเปอร์", href: "../page/drawingdetail.html?id=19" }
         ],
         graphic: [
             { type: "image", src: "../img/chon/gp1.jpg", title: "My First Artwork", artist: "ชอน", href: "../page/graphicdetail.html?id=01" },
@@ -15,7 +15,7 @@
         motion: [
             { type: "video", src: "../img/chon/motion.mp4", title: "First Motion Work", artist: "ชอน", href: "../page/motiondetail.html?id=01" },
             { type: "video", src: "../img/tan/pic/motion/motion1.mp4", title: "Third Motion Work", artist: "ตาล", href: "../page/motiondetail.html?id=03" },
-            { type: "video", src: "../img/per/Motion/PINBALL.mp4", title: "Sixth Motion Work", artist: "เป้อ", href: "../page/motiondetail.html?id=06" },
+            { type: "video", src: "../img/per/Motion/PINBALL.mp4", title: "Sixth Motion Work", artist: "ซุปเปอร์", href: "../page/motiondetail.html?id=06" },
             { type: "video", src: "../img/meme/pic/100_.mp4", title: "Eighth Motion Work", artist: "เมเม่", href: "../page/motiondetail.html?id=08" }
         ],
         photo: [

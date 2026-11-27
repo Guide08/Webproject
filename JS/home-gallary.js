@@ -11,7 +11,7 @@
         { type: "image", src: "../img/sunya/Drawing/draw7.jpg", title: "Seventh Artwork", category: "DRAWING", artist: "ซันย่า", href: "../page/drawingdetail.html?id=07" },
         { type: "image", src: "../img/sunya/Drawing/draw8.jpg", title: "Eighth Artwork", category: "DRAWING", artist: "ซันย่า", href: "../page/drawingdetail.html?id=08" },
         { type: "image", src: "../img/tan/pic/drawing/Box.jpg", title: "Seventeenth Artwork", category: "DRAWING", artist: "ตาล", href: "../page/drawingdetail.html?id=17" },
-        { type: "image", src: "../img/per/drawing/3DGeometry.jpg", title: "Nineteenth Artwork", category: "DRAWING", artist: "เป้อ", href: "../page/drawingdetail.html?id=19" },
+        { type: "image", src: "../img/per/Drawing/3DGeometry.jpg", title: "Nineteenth Artwork", category: "DRAWING", artist: "ซุปเปอร์", href: "../page/drawingdetail.html?id=19" },
         { type: "image", src: "../img/meme/pic/draw1.jpg", title: "Twenty-Second Artwork", category: "DRAWING", artist: "เมเม่", href: "../page/drawingdetail.html?id=22" },
 
         // GRAPHIC
@@ -21,7 +21,7 @@
         { type: "image", src: "../img/tan/pic/graphic/gp1.jpg", title: "Sixth Artwork", category: "GRAPHIC", artist: "ตาล", href: "../page/graphicdetail.html?id=06" },
         { type: "image", src: "../img/bing/pic/gp1.png", title: "Tenth Artwork", category: "GRAPHIC", artist: "บิง", href: "../page/graphicdetail.html?id=10" },
         { type: "image", src: "../img/pond/Graphic/gp1.jpg", title: "Thirteenth Artwork", category: "GRAPHIC", artist: "ปอน", href: "../page/graphicdetail.html?id=13" },
-        { type: "image", src: "../img/per/Graphic/gp1.png", title: "Sixteenth Artwork", category: "GRAPHIC", artist: "เป้อ", href: "../page/graphicdetail.html?id=16" },
+        { type: "image", src: "../img/per/Graphic/gp1.png", title: "Sixteenth Artwork", category: "GRAPHIC", artist: "ซุปเปอร์", href: "../page/graphicdetail.html?id=16" },
         { type: "image", src: "../img/meme/pic/gp1.png", title: "Twentieth Artwork", category: "GRAPHIC", artist: "เมเม่", href: "../page/graphicdetail.html?id=20" },
         { type: "image", src: "../img/ham/gp1.png", title: "Twenty-Fifth Artwork", category: "GRAPHIC", artist: "แฮม", href: "../page/graphicdetail.html?id=25" },
 
@@ -30,13 +30,13 @@
         { type: "image", src: "../img/tan/pic/photo/photo1.jpg", title: "Second Artwork", category: "PHOTO", artist: "ตาล", href: "../page/photodetail.html?id=02" },
         { type: "image", src: "../img/bing/pic/photo1.png", title: "Fourth Artwork", category: "PHOTO", artist: "บิง", href: "../page/photodetail.html?id=04" },
         { type: "image", src: "../img/pond/Photo/photo1.jpg", title: "Eighth Artwork", category: "PHOTO", artist: "ปอน", href: "../page/photodetail.html?id=08" },
-        { type: "image", src: "../img/per/Photo/photo1.jpg", title: "Twelfth Artwork", category: "PHOTO", artist: "เป้อ", href: "../page/photodetail.html?id=12" },
+        { type: "image", src: "../img/per/Photo/photo1.jpg", title: "Twelfth Artwork", category: "PHOTO", artist: "ซุปเปอร์", href: "../page/photodetail.html?id=12" },
         { type: "image", src: "../img/ham/photo1.png", title: "Fifteenth Artwork", category: "PHOTO", artist: "แฮม", href: "../page/photodetail.html?id=15" },
 
         // MOTION
         { type: "video", src: "../img/chon/motion.mp4", title: "First Motion Work", category: "MOTION", artist: "ชอน", href: "../page/motiondetail.html?id=01" },
         { type: "video", src: "../img/tan/pic/motion/motion1.mp4", title: "Third Motion Work", category: "MOTION", artist: "ตาล", href: "../page/motiondetail.html?id=03" },
-        { type: "video", src: "../img/per/Motion/PINBALL.mp4", title: "Sixth Motion Work", category: "MOTION", artist: "เป้อ", href: "../page/motiondetail.html?id=06" },
+        { type: "video", src: "../img/per/Motion/PINBALL.mp4", title: "Sixth Motion Work", category: "MOTION", artist: "ซุปเปอร์", href: "../page/motiondetail.html?id=06" },
         { type: "video", src: "../img/meme/pic/100_.mp4", title: "Eighth Motion Work", category: "MOTION", artist: "เมเม่", href: "../page/motiondetail.html?id=08" }
     ];
 

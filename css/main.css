@@ -1114,6 +1114,7 @@ section {
     margin: 34px auto 28px;
     cursor: ns-resize;
     user-select: none;
+    scroll-margin-top: 90px;
 }
 
 .review-card {
