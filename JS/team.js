@@ -24,7 +24,7 @@ const teamRowsData = [
             name: "นาย จักรพรรณ การุณยฐิติ",
             shortName: "กาย",
             role: "UX/UI Design",
-            image: "../img/team/guy.jpg"
+            image: "../img/team/guy.JPG"
         }
     ],
     // แถวที่ 2 (theme-yellow)
@@ -72,7 +72,7 @@ const teamRowsData = [
             name: "นาย พชร นามสอน",
             shortName: "ชอน",
             role: "Web Developer",
-            image: "../img/team/chon.jpg"
+            image: "../img/team/chon.JPG"
         }
     ]
 ];
