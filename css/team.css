@@ -4,6 +4,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    font-family: 'Poppins', 'Noto Sans Thai', sans-serif;
 }
 
 html::-webkit-scrollbar,
@@ -15,22 +16,25 @@ body::-webkit-scrollbar {
 
 html,
 body {
+    width: 100%;
     scrollbar-width: none;
     -ms-overflow-style: none;
     background-color: #ffffff;
     color: #2c2c2c;
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-family: 'Poppins', 'Noto Sans Thai', sans-serif;
     overflow-x: hidden;
 }
 
 .team-page {
+    width: 100%;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
-/*  NAVBAR  */
+/* NAVBAR */
 .team-navbar {
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -119,7 +123,7 @@ body {
     transform: translateY(-2px);
 }
 
-/*  HEADER  */
+/* HEADER */
 .team-header {
     position: relative;
     padding: clamp(32px, 5vw, 64px) clamp(24px, 6vw, 96px) clamp(20px, 3vw, 40px);
@@ -187,7 +191,7 @@ body {
     z-index: 1;
 }
 
-/*  TEAM SECTION  */
+/* TEAM SECTION */
 .team-section {
     flex: 1;
     padding: clamp(16px, 3vw, 36px) 0 clamp(48px, 6vw, 90px);
@@ -232,7 +236,7 @@ body {
     transform: translateY(-4px);
 }
 
-/*  ฝั่งขวา: การ์ดโปรไฟล์สมาชิก  */
+/* ฝั่งขวา: การ์ดโปรไฟล์สมาชิก */
 .member-card {
     width: 100%;
     background-color: var(--card-bg);
@@ -314,7 +318,7 @@ body {
         linear-gradient(to bottom right, transparent calc(50% - 1px), rgba(0, 0, 0, 0.35), transparent calc(50% + 1px));
 }
 
-/*  ธีมสีทั้ง 3 แถว  */
+/* ธีมสีทั้ง 3 แถว */
 .theme-blue {
     --stack-bg: #d9f1f4;
     --card-bg: #d9f1f4;
@@ -333,7 +337,7 @@ body {
     --photo-bg: #467078;
 }
 
-/*  STACK INTERACTIVE ITEMS  */
+/* STACK INTERACTIVE ITEMS */
 .card-stack .stack-item {
     cursor: pointer;
     overflow: hidden;
@@ -430,8 +434,9 @@ body {
     }
 }
 
-/*  FOOTER  */
+/* FOOTER */
 .team-footer {
+    width: 100%;
     background-color: #fbfad6;
     padding: clamp(20px, 3vw, 32px) clamp(20px, 4vw, 56px);
     display: grid;
@@ -542,7 +547,7 @@ body {
     margin: 0;
 }
 
-/*  RESPONSIVE  */
+/* RESPONSIVE */
 @media (max-width: 900px) {
     .team-row {
         grid-template-columns: 1fr;

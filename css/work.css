@@ -1,11 +1,20 @@
-
 /* GENERAL */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Noto Sans Thai', sans-serif;
+}
+
 html,
 body {
-    scrollbar-width: none; 
+    scrollbar-width: none;
     -ms-overflow-style: none;
     width: 100%;
     min-height: 100%;
+    font-family: 'Poppins', 'Noto Sans Thai', sans-serif;
 }
 
 html::-webkit-scrollbar,
@@ -31,7 +40,6 @@ body {
 }
 
 /* NAVBAR */
-
 .work-navbar {
     min-height: 63px;
     padding: 10px 35px;
@@ -140,9 +148,7 @@ body {
     flex-shrink: 0;
 }
 
-
 /* NAVIGATION MENU */
-
 .nav-menu {
     display: flex;
     align-items: center;
@@ -178,9 +184,7 @@ body {
     transform: translateY(-2px);
 }
 
-
 /* CATEGORY SECTION */
-
 .category-section {
     padding: 12px 25px 31px;
     background: #fff;
@@ -217,10 +221,9 @@ body {
     text-align: center;
 }
 
-/*  CATEGORY CARDS*/
-
+/* CATEGORY CARDS */
 .category-container {
-  max-width: min(92vw, 1360px);
+    max-width: min(92vw, 1360px);
     margin-inline: auto;
 }
 
@@ -231,11 +234,11 @@ body {
     justify-content: center;
     width: 100%;
     min-height: clamp(95px, 14vw, 175px);
-    background-color: #f8d4dc; 
-    border: 1px solid #d8b8c0; 
+    background-color: #f8d4dc;
+    border: 1px solid #d8b8c0;
     padding: 16px 24px;
     border-radius: clamp(28px, 4.5vw, 64px);
-    color: #ffffff; 
+    color: #ffffff;
     text-decoration: none;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -248,19 +251,16 @@ body {
     color: #ffffff;
 }
 
-/* FOOTER*/
-
+/* FOOTER */
 .work-footer {
+    width: 100%;
     min-height: 37px;
     padding: 8px 15px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     background: #e2fcfd;
     border-top: 1px solid #f4cbd4;
-
     color: #559eaa;
     font-size: 9px;
 }
@@ -279,9 +279,7 @@ body {
     border-radius: 50%;
 }
 
-
 @media (max-width: 576px) {
-
     .work-page {
         width: 100%;
         margin: 0 auto;
@@ -330,5 +328,4 @@ body {
         border-radius: 28px;
         font-size: 12px;
     }
-
 }
