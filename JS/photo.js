@@ -3,7 +3,7 @@
 const artworks = {
 
     "01": {
-        image: "../img/ชอน/photo1.jpg",
+        image: "../img/chon/photo1.jpg",
         title: "My First Artwork",
         category: "GRAPHIC DESIGN",
         concept: "My inspiration and concept",
@@ -11,7 +11,7 @@ const artworks = {
     },
 
     "02": {
-        image: "../img/ตาล/ผลงาน/photo/photo1.jpg",
+        image: "../img/tan/pic/photo/photo1.jpg",
         title: "Second Artwork",
         category: "Graphic Design",
         concept: "Another artwork concept",
@@ -19,7 +19,7 @@ const artworks = {
     },
 
     "03": {
-        image: "../img/ตาล/ผลงาน/photo/photo2.jpg",
+        image: "../img/tan/pic/photo/photo2.jpg",
         title: "Third Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -27,7 +27,7 @@ const artworks = {
     },
 
     "04": {
-        image: "../img/บิง/รูป/photo1.png",
+        image: "../img/bing/pic/photo1.png",
         title: "Fourth Artwork",
         category: "DRAWING",
         concept: "Innovative concept",
@@ -35,7 +35,7 @@ const artworks = {
     },
 
     "05": {
-        image: "../img/บิง/รูป/photo2.jpg",
+        image: "../img/bing/pic/photo2.jpg",
         title: "Fifth Artwork",
         category: "DRAWING",
         concept: "Unique concept",
@@ -43,7 +43,7 @@ const artworks = {
     },
 
     "06": {
-        image: "../img/บิง/รูป/photo3.jpg",
+        image: "../img/bing/pic/photo3.jpg",
         title: "Sixth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -51,7 +51,7 @@ const artworks = {
     },
 
     "07": {
-        image: "../img/บิง/รูป/photo4.jpg",
+        image: "../img/bing/pic/photo4.jpg",
         title: "Seventh Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -59,7 +59,7 @@ const artworks = {
     },
 
     "08": {
-        image: "../img/ปอน/Photo/photo1.jpg",
+        image: "../img/pond/Photo/photo1.jpg",
         title: "Eighth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -67,7 +67,7 @@ const artworks = {
     },
 
     "09": {
-        image: "../img/ปอน/Photo/photo2.jpg",
+        image: "../img/pond/Photo/photo2.jpg",
         title: "Ninth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -75,7 +75,7 @@ const artworks = {
     },
 
     "10": {
-        image: "../img/ปอน/Photo/photo3.jpg",
+        image: "../img/pond/Photo/photo3.jpg",
         title: "Tenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -83,7 +83,7 @@ const artworks = {
     },
 
     "11": {
-        image: "../img/ปอน/Photo/photo4.jpg",
+        image: "../img/pond/Photo/photo4.jpg",
         title: "Eleventh Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -91,7 +91,7 @@ const artworks = {
     },
 
     "12": {
-        image: "../img/เป้อ/Photo/photo1.jpg",
+        image: "../img/per/Photo/photo1.jpg",
         title: "Twelfth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -99,7 +99,7 @@ const artworks = {
     },
 
     "13": {
-        image: "../img/เป้อ/Photo/photo2.jpg",
+        image: "../img/per/Photo/photo2.jpg",
         title: "Thirteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -107,7 +107,7 @@ const artworks = {
     },
 
     "14": {
-        image: "../img/เป้อ/Photo/photo3.jpg",
+        image: "../img/per/Photo/photo3.jpg",
         title: "Fourteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -115,7 +115,7 @@ const artworks = {
     },
 
     "15": {
-        image: "../img/แฮม/photo1.png",
+        image: "../img/ham/photo1.png",
         title: "Fifteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -126,12 +126,12 @@ const artworks = {
 
 /* ARTIST AVATARS MAPPING */
 const artistAvatars = {
-    "ชอน": "../img/รูปภาพคน/ชอน.JPG",
-    "ตาล": "../img/รูปภาพคน/ตาล.JPG",
-    "บิง": "../img/รูปภาพคน/บิง.JPG",
-    "ปอน": "../img/รูปภาพคน/ปอน.JPG",
-    "ซุปเปอร์": "../img/รูปภาพคน/เป้อ.JPG",
-    "แฮม": "../img/รูปภาพคน/แฮม.JPG"
+    "ชอน": "../img/team/chon.jpg",
+    "ตาล": "../img/team/tan.jpg",
+    "บิง": "../img/team/bing.jpg",
+    "ปอน": "../img/team/pond.jpg",
+    "ซุปเปอร์": "../img/team/per.jpg",
+    "แฮม": "../img/team/ham.jpg"
 };
 
 function setArtistAvatar(imgEl, artistName) {

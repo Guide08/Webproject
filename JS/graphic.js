@@ -3,7 +3,7 @@
 const artworks = {
 
     "01": {
-        image: "../img/ชอน/gp1.jpg",
+        image: "../img/chon/gp1.jpg",
         title: "My First Artwork",
         category: "GRAPHIC",
         concept: "My inspiration and concept",
@@ -11,7 +11,7 @@ const artworks = {
     },
 
     "02": {
-        image: "../img/ชอน/gp2.jpg",
+        image: "../img/chon/gp2.jpg",
         title: "Second Artwork",
         category: "GRAPHIC",
         concept: "Another artwork concept",
@@ -19,7 +19,7 @@ const artworks = {
     },
 
     "03": {
-        image: "../img/ชอน/gp3.jpg",
+        image: "../img/chon/gp3.jpg",
         title: "Third Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -27,7 +27,7 @@ const artworks = {
     },
 
     "04": {
-        image: "../img/ซันย่า/Character/gp2.jpg",
+        image: "../img/sunya/Character/gp2.jpg",
         title: "Fourth Artwork",
         category: "GRAPHIC",
         concept: "Innovative concept",
@@ -35,7 +35,7 @@ const artworks = {
     },
 
     "05": {
-        image: "../img/ซันย่า/Character/gp1.jpg",
+        image: "../img/sunya/Character/gp1.jpg",
         title: "Fifth Artwork",
         category: "GRAPHIC",
         concept: "Unique concept",
@@ -43,7 +43,7 @@ const artworks = {
     },
 
     "06": {
-        image: "../img/ตาล/ผลงาน/graphic/gp1.jpg",
+        image: "../img/tan/ผลงาน/graphic/gp1.jpg",
         title: "Sixth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -51,7 +51,7 @@ const artworks = {
     },
 
     "07": {
-        image: "../img/ตาล/ผลงาน/graphic/gp2.png",
+        image: "../img/tan/pic/graphic/gp2.png",
         title: "Seventh Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -59,7 +59,7 @@ const artworks = {
     },
 
     "08": {
-        image: "../img/ตาล/ผลงาน/graphic/gp3.jpg",
+        image: "../img/tan/pic/graphic/gp3.jpg",
         title: "Eighth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -67,7 +67,7 @@ const artworks = {
     },
 
     "09": {
-        image: "../img/ตาล/ผลงาน/graphic/gp4.png",
+        image: "../img/tan/pic/graphic/gp4.png",
         title: "Ninth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -75,7 +75,7 @@ const artworks = {
     },
 
     "10": {
-        image: "../img/บิง/รูป/gp1.png",
+        image: "../img/bing/pic/gp1.png",
         title: "Tenth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -83,7 +83,7 @@ const artworks = {
     },
 
     "11": {
-        image: "../img/บิง/รูป/gp2.png",
+        image: "../img/bing/pic/gp2.png",
         title: "Eleventh Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -91,7 +91,7 @@ const artworks = {
     },
 
     "12": {
-        image: "../img/บิง/รูป/gp3.png",
+        image: "../img/bing/pic/gp3.png",
         title: "Twelfth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -99,7 +99,7 @@ const artworks = {
     },
 
     "13": {
-        image: "../img/ปอน/Graphic/gp1.jpg",
+        image: "../img/pond/Graphic/gp1.jpg",
         title: "Thirteenth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -107,7 +107,7 @@ const artworks = {
     },
 
     "14": {
-        image: "../img/ปอน/Graphic/gp2.png",
+        image: "../img/pond/Graphic/gp2.png",
         title: "Fourteenth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -115,7 +115,7 @@ const artworks = {
     },
 
     "15": {
-        image: "../img/ปอน/Graphic/gp3.jpg",
+        image: "../img/pond/Graphic/gp3.jpg",
         title: "Fifteenth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -123,7 +123,7 @@ const artworks = {
     },
 
     "16": {
-        image: "../img/เป้อ/Graphic/gp1.png",
+        image: "../img/per/Graphic/gp1.png",
         title: "Sixteenth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -131,7 +131,7 @@ const artworks = {
     },
 
     "17": {
-        image: "../img/เป้อ/Graphic/gp2.jpg",
+        image: "../img/per/Graphic/gp2.jpg",
         title: "Seventeenth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -139,7 +139,7 @@ const artworks = {
     },
 
     "18": {
-        image: "../img/เป้อ/Graphic/gp4.png",
+        image: "../img/per/Graphic/gp4.png",
         title: "Eighteenth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -147,7 +147,7 @@ const artworks = {
     },
 
     "19": {
-        image: "../img/เป้อ/Graphic/gp5.jpg",
+        image: "../img/per/Graphic/gp5.jpg",
         title: "Nineteenth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -155,7 +155,7 @@ const artworks = {
     },
 
     "20": {
-        image: "../img/เมเม่/ผลงาน/gp1.png",
+        image: "../img/meme/pic/gp1.png",
         title: "Twentieth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -163,7 +163,7 @@ const artworks = {
     },
 
     "21": {
-        image: "../img/เมเม่/ผลงาน/gp2.png",
+        image: "../img/meme/pic/gp2.png",
         title: "Twenty-First Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -171,7 +171,7 @@ const artworks = {
     },
 
     "22": {
-        image: "../img/เมเม่/ผลงาน/gp3.png",
+        image: "../img/meme/pic/gp3.png",
         title: "Twenty-Second Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -179,7 +179,7 @@ const artworks = {
     },
 
     "23": {
-        image: "../img/เมเม่/ผลงาน/gp4.png",
+        image: "../img/meme/pic/gp4.png",
         title: "Twenty-Third Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -187,7 +187,7 @@ const artworks = {
     },
 
     "24": {
-        image: "../img/เมเม่/ผลงาน/gp5.png",
+        image: "../img/meme/pic/gp5.png",
         title: "Twenty-Fourth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -195,7 +195,7 @@ const artworks = {
     },
 
     "25": {
-        image: "../img/แฮม/gp1.png",
+        image: "../img/ham/gp1.png",
         title: "Twenty-Fifth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -203,7 +203,7 @@ const artworks = {
     },
 
     "26": {
-        image: "../img/แฮม/gp2.png",
+        image: "../img/ham/gp2.png",
         title: "Twenty-Sixth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -211,7 +211,7 @@ const artworks = {
     },
 
     "27": {
-        image: "../img/แฮม/gp3.png",
+        image: "../img/ham/gp3.png",
         title: "Twenty-Seventh Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -219,7 +219,7 @@ const artworks = {
     },
 
     "28": {
-        image: "../img/แฮม/gp4.png",
+        image: "../img/ham/gp4.png",
         title: "Twenty-Eighth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
@@ -227,7 +227,7 @@ const artworks = {
     },
 
     "29": {
-        image: "../img/แฮม/gp5.png",
+        image: "../img/ham/gp5.png",
         title: "Twenty-Ninth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",

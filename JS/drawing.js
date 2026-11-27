@@ -3,7 +3,7 @@
 const artworks = {
 
     "01": {
-        image: "../img/ชอน/drawing1.png",
+        image: "../img/chon/drawing1.png",
         title: "My First Artwork",
         category: "DRAWING",
         concept: "My inspiration and concept",
@@ -11,7 +11,7 @@ const artworks = {
     },
 
     "02": {
-        image: "../img/ซันย่า/Drawing/draw2.jpg",
+        image: "../img/sunya/Drawing/draw2.jpg",
         title: "Second Artwork",
         category: "DRAWING",
         concept: "Another artwork concept",
@@ -19,7 +19,7 @@ const artworks = {
     },
 
     "03": {
-        image: "../img/ซันย่า/Drawing/draw3.jpg",
+        image: "../img/sunya/Drawing/draw3.jpg",
         title: "Third Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -27,7 +27,7 @@ const artworks = {
     },
 
     "04": {
-        image: "../img/ซันย่า/Drawing/draw4.jpg",
+        image: "../img/sunya/Drawing/draw4.jpg",
         title: "Fourth Artwork",
         category: "DRAWING",
         concept: "Innovative concept",
@@ -35,7 +35,7 @@ const artworks = {
     },
 
     "05": {
-        image: "../img/ซันย่า/Drawing/draw5.jpg",
+        image: "../img/sunya/Drawing/draw5.jpg",
         title: "Fifth Artwork",
         category: "DRAWING",
         concept: "Unique concept",
@@ -43,7 +43,7 @@ const artworks = {
     },
 
     "06": {
-        image: "../img/ซันย่า/Drawing/draw6.jpg",
+        image: "../img/sunya/Drawing/draw6.jpg",
         title: "Sixth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -51,7 +51,7 @@ const artworks = {
     },
 
     "07": {
-        image: "../img/ซันย่า/Drawing/draw7.jpg",
+        image: "../img/sunya/Drawing/draw7.jpg",
         title: "Seventh Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -59,7 +59,7 @@ const artworks = {
     },
 
     "08": {
-        image: "../img/ซันย่า/Drawing/draw8.jpg",
+        image: "../img/sunya/Drawing/draw8.jpg",
         title: "Eighth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -67,7 +67,7 @@ const artworks = {
     },
 
     "09": {
-        image: "../img/ซันย่า/Drawing/draw9.jpg",
+        image: "../img/sunya/Drawing/draw9.jpg",
         title: "Ninth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -75,7 +75,7 @@ const artworks = {
     },
 
     "10": {
-        image: "../img/ซันย่า/Drawing/draw10.jpg",
+        image: "../img/sunya/Drawing/draw10.jpg",
         title: "Tenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -83,7 +83,7 @@ const artworks = {
     },
 
     "11": {
-        image: "../img/ซันย่า/Drawing/draw11.jpg",
+        image: "../img/sunya/Drawing/draw11.jpg",
         title: "Eleventh Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -91,7 +91,7 @@ const artworks = {
     },
 
     "12": {
-        image: "../img/ซันย่า/Drawing/draw12.jpg",
+        image: "../img/sunya/Drawing/draw12.jpg",
         title: "Twelfth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -99,7 +99,7 @@ const artworks = {
     },
 
     "13": {
-        image: "../img/ซันย่า/Drawing/draw13.jpg",
+        image: "../img/sunya/Drawing/draw13.jpg",
         title: "Thirteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -107,7 +107,7 @@ const artworks = {
     },
 
     "14": {
-        image: "../img/ซันย่า/Drawing/draw14.jpg",
+        image: "../img/sunya/Drawing/draw14.jpg",
         title: "Fourteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -115,7 +115,7 @@ const artworks = {
     },
 
     "15": {
-        image: "../img/ซันย่า/Drawing/draw15.jpg",
+        image: "../img/sunya/Drawing/draw15.jpg",
         title: "Fifteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -123,7 +123,7 @@ const artworks = {
     },
 
     "16": {
-        image: "../img/ซันย่า/Drawing/วาดเขียนภาพ.jpg",
+        image: "../img/sunya/Drawing/วาดเขียนภาพ.jpg",
         title: "Sixteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -131,7 +131,7 @@ const artworks = {
     },
 
     "17": {
-        image: "../img/ตาล/ผลงาน/drawing/Box.jpg",
+        image: "../img/tan/pic/drawing/Box.jpg",
         title: "Seventeenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -139,7 +139,7 @@ const artworks = {
     },
 
     "18": {
-        image: "../img/ตาล/ผลงาน/drawing/Plate Glass Fork.jpg",
+        image: "../img/tan/pic/drawing/Plate Glass Fork.jpg",
         title: "Eighteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -147,7 +147,7 @@ const artworks = {
     },
 
     "19": {
-        image: "../img/เป้อ/drawing/3DGeometry.jpg",
+        image: "../img/per/drawing/3DGeometry.jpg",
         title: "Nineteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -155,7 +155,7 @@ const artworks = {
     },
 
     "20": {
-        image: "../img/เป้อ/drawing/House Perspective.jpg",
+        image: "../img/per/drawing/House Perspective.jpg",
         title: "Twentieth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -163,7 +163,7 @@ const artworks = {
     },
 
     "21": {
-        image: "../img/เป้อ/drawing/Leaf.jpg",
+        image: "../img/per/drawing/Leaf.jpg",
         title: "Twenty-First Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -171,7 +171,7 @@ const artworks = {
     },
 
     "22": {
-        image: "../img/เมเม่/ผลงาน/draw1.jpg",
+        image: "../img/meme/pic/draw1.jpg",
         title: "Twenty-Second Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -179,7 +179,7 @@ const artworks = {
     },
 
     "23": {
-        image: "../img/เมเม่/ผลงาน/draw2.jpg",
+        image: "../img/meme/pic/draw2.jpg",
         title: "Twenty-Third Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",

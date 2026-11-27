@@ -3,7 +3,7 @@
 const artworks = {
 
     "01": {
-        video: "../img/ชอน/motion.mp4",
+        video: "../img/chon/motion.mp4",
         poster: "",
         title: "First Motion Work",
         category: "MOTION",
@@ -12,7 +12,7 @@ const artworks = {
     },
 
     "02": {
-        video: "../img/ตอง/motion.mp4",
+        video: "../img/tong/motion.mp4",
         poster: "",
         title: "Second Motion Work",
         category: "MOTION",
@@ -21,7 +21,7 @@ const artworks = {
     },
 
     "03": {
-        video: "../img/ตาล/ผลงาน/motion/motion1.mp4",
+        video: "../img/tan/pic/motion/motion1.mp4",
         poster: "",
         title: "Third Motion Work",
         category: "MOTION",
@@ -30,7 +30,7 @@ const artworks = {
     },
 
     "04": {
-        video: "../img/ตาล/ผลงาน/motion/motion2.mp4",
+        video: "../img/tan/pic/motion/motion2.mp4",
         poster: "",
         title: "Fourth Motion Work",
         category: "MOTION",
@@ -39,7 +39,7 @@ const artworks = {
     },
 
     "05": {
-        video: "../img/ปอน/Motion/ปอน_ซัน.mp4",
+        video: "../img/pond/Motion/pond_sun.mp4",
         poster: "",
         title: "Fifth Motion Work",
         category: "MOTION",
@@ -48,7 +48,7 @@ const artworks = {
     },
 
     "06": {
-        video: "../img/เป้อ/Motion/PINBALL.mp4",
+        video: "../img/per/Motion/PINBALL.mp4",
         poster: "",
         title: "Sixth Motion Work",
         category: "MOTION",
@@ -57,7 +57,7 @@ const artworks = {
     },
 
     "07": {
-        video: "../img/เป้อ/Motion/CARTOON.mp4",
+        video: "../img/per/Motion/CARTOON.mp4",
         poster: "",
         title: "Seventh Motion Work",
         category: "MOTION",
@@ -66,7 +66,7 @@ const artworks = {
     },
 
     "08": {
-        video: "../img/เมเม่/ผลงาน/100_.mp4",
+        video: "../img/meme/pic/100_.mp4",
         poster: "",
         title: "Eighth Motion Work",
         category: "MOTION",
@@ -75,7 +75,7 @@ const artworks = {
     },
 
     "09": {
-        video: "../img/เมเม่/ผลงาน/ตอง_เม่.mp4",
+        video: "../img/meme/pic/ตอง_เม่.mp4",
         poster: "",
         title: "Ninth Motion Work",
         category: "MOTION",
@@ -87,12 +87,12 @@ const artworks = {
 
 /* ARTIST AVATARS MAPPING */
 const artistAvatars = {
-    "ชอน": "../img/รูปภาพคน/ชอน.JPG",
-    "ตอง": "../img/รูปภาพคน/ตอง.JPG",
-    "ตาล": "../img/รูปภาพคน/ตาล.JPG",
-    "ปอน": "../img/รูปภาพคน/ปอน.JPG",
-    "ซุปเปอร์": "../img/รูปภาพคน/เป้อ.JPG",
-    "เมเม่": "../img/รูปภาพคน/เมเม่.JPG"
+    "ชอน": "../img/team/chon.jpg",
+    "ตอง": "../img/team/tong.jpg",
+    "ตาล": "../img/team/tan.jpg",
+    "ปอน": "../img/team/pon.jpg",
+    "ซุปเปอร์": "../img/team/per.jpg",
+    "เมเม่": "../img/team/meme.jpg"
 };
 
 function setArtistAvatar(imgEl, artistName) {

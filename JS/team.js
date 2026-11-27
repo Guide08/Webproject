@@ -4,27 +4,27 @@ const teamRowsData = [
     [
         {
             name: "นางสาว รัฐธิดา เซ็นเสถียร",
-            shortName: "ซันย่า",
+            shortName: "Web Structure/Data Analysis Report",
             role: "CEO • Project Management",
-            image: "../img/รูปภาพคน/ซันย่า1.jpg"
+            image: "../img/team/sunya1.jpg"
         },
         {
             name: "นางสาว พรนัชชา สุริยงค์",
             shortName: "ปอน",
-            role: "Co-Founder • Strategy",
-            image: "../img/รูปภาพคน/ปอน.jpg"
+            role: "Google Forms/Web Structure",
+            image: "../img/team/pond.jpg"
         },
         {
             name: "นางสาว ภัสสร วงศ์พิพิธ",
             shortName: "แฮม",
-            role: "Art Director",
-            image: "../img/รูปภาพคน/แฮม.jpg"
+            role: "UX/UI Design",
+            image: "../img/team/ham.jpg"
         },
         {
             name: "นาย จักรพรรณ การุณยฐิติ",
             shortName: "กาย",
-            role: "Producer",
-            image: "../img/รูปภาพคน/พี่กาย.jpg"
+            role: "UX/UI Design",
+            image: "../img/team/guy.jpg"
         }
     ],
     // แถวที่ 2 (theme-yellow)
@@ -32,26 +32,26 @@ const teamRowsData = [
         {
             name: "นาง สาวกรชนก สร้อยทอง",
             shortName: "ตอง",
-            role: "Character & Illustrator",
-            image: "../img/รูปภาพคน/ตอง.jpg"
+            role: "Web Structure/Operational Planning Results Report",
+            image: "../img/team/tong.jpg"
         },
         {
             name: "นางสาว ณัฐณิชา สองธานี",
             shortName: "ตาล",
-            role: "Graphic Designer",
-            image: "../img/รูปภาพคน/ตาล.jpg"
+            role: "UX/UI Design",
+            image: "../img/team/tan.jpg"
         },
         {
             name: "นางสาว อรอนงค์ พุ่มพวง",
             shortName: "เมเม่",
-            role: "Motion Designer",
-            image: "../img/รูปภาพคน/เมเม่.jpg"
+            role: "UX/UI Design/Web Structure",
+            image: "../img/team/meme.jpg"
         },
         {
             name: "นาย จักริน ภัทรพสุกุล",
             shortName: "บิง",
-            role: "Photographer",
-            image: "../img/รูปภาพคน/บิง2.jpg"
+            role: "Photographer/Gantt Chart",
+            image: "../img/team/bing2.jpg"
         }
     ],
     // แถวที่ 3 (theme-teal) — 3 คน
@@ -59,20 +59,20 @@ const teamRowsData = [
         {
             name: "นาย วรากร เฟื่องฟู",
             shortName: "ไกด์",
-            role: "Frontend Developer",
-            image: "../img/รูปภาพคน/ไกด์.jpg"
+            role: "Web Developer",
+            image: "../img/team/kide.jpg"
         },
         {
             name: "นาย ธีรภัทร สุคําภา",
             shortName: "ซุปเปอร์",
-            role: "Backend Developer",
-            image: "../img/รูปภาพคน/เป้อ.jpg"
+            role: "Web Developer",
+            image: "../img/team/per.jpg"
         },
         {
             name: "นาย พชร นามสอน",
             shortName: "ชอน",
-            role: "UI/UX & Web",
-            image: "../img/รูปภาพคน/ชอน.jpg"
+            role: "Web Developer",
+            image: "../img/team/chon.jpg"
         }
     ]
 ];
