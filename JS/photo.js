@@ -128,7 +128,7 @@ const artworks = {
 const artistAvatars = {
     "ชอน": "../img/team/chon.JPG",
     "ตาล": "../img/team/tan.jpg",
-    "บิง": "../img/team/bing.jpg",
+    "บิง": "../img/team/bing2.jpg",
     "ปอน": "../img/team/pond.jpg",
     "ซุปเปอร์": "../img/team/per.jpg",
     "แฮม": "../img/team/ham.jpg"

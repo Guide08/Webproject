@@ -43,7 +43,7 @@ const artworks = {
     },
 
     "06": {
-        image: "../img/tan/ผลงาน/graphic/gp1.jpg",
+        image: "../img/tan/pic/graphic/gp1.jpg",
         title: "Sixth Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",

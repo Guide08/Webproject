@@ -139,7 +139,7 @@ const artworks = {
     },
 
     "18": {
-        image: "../img/tan/pic/drawing/Plate Glass Fork.jpg",
+        image: "../img/tan/pic/drawing/Plate_Glass_Fork.jpg",
         title: "Eighteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -147,7 +147,7 @@ const artworks = {
     },
 
     "19": {
-        image: "../img/per/drawing/3DGeometry.jpg",
+        image: "../img/per/Drawing/3DGeometry.jpg",
         title: "Nineteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -155,7 +155,7 @@ const artworks = {
     },
 
     "20": {
-        image: "../img/per/drawing/House Perspective.jpg",
+        image: "../img/per/Drawing/HousePerspective.jpg",
         title: "Twentieth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
@@ -163,7 +163,7 @@ const artworks = {
     },
 
     "21": {
-        image: "../img/per/drawing/Leaf.jpg",
+        image: "../img/per/Drawing/Leaf.jpg",
         title: "Twenty-First Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
