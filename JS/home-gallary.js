@@ -11,7 +11,7 @@
         { type: "image", src: "../img/ซันย่า/Drawing/draw7.jpg", title: "Seventh Artwork", category: "DRAWING", artist: "ซันย่า", href: "../page/drawingdetail.html?id=07" },
         { type: "image", src: "../img/ซันย่า/Drawing/draw8.jpg", title: "Eighth Artwork", category: "DRAWING", artist: "ซันย่า", href: "../page/drawingdetail.html?id=08" },
         { type: "image", src: "../img/ตาล/ผลงาน/drawing/Box.jpg", title: "Seventeenth Artwork", category: "DRAWING", artist: "ตาล", href: "../page/drawingdetail.html?id=17" },
-        { type: "image", src: "../img/เป้อ/drawing/3D Geometry.jpg", title: "Nineteenth Artwork", category: "DRAWING", artist: "เป้อ", href: "../page/drawingdetail.html?id=19" },
+        { type: "image", src: "../img/เป้อ/drawing/3DGeometry.jpg", title: "Nineteenth Artwork", category: "DRAWING", artist: "เป้อ", href: "../page/drawingdetail.html?id=19" },
         { type: "image", src: "../img/เมเม่/ผลงาน/draw1.jpg", title: "Twenty-Second Artwork", category: "DRAWING", artist: "เมเม่", href: "../page/drawingdetail.html?id=22" },
 
         // GRAPHIC

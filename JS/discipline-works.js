@@ -4,7 +4,7 @@
             { type: "image", src: "../img/ชอน/drawing1.png", title: "My First Artwork", artist: "ชอน", href: "../page/drawingdetail.html?id=01" },
             { type: "image", src: "../img/ซันย่า/Drawing/draw2.jpg", title: "Second Artwork", artist: "ซันย่า", href: "../page/drawingdetail.html?id=02" },
             { type: "image", src: "../img/ตาล/ผลงาน/drawing/Box.jpg", title: "Seventeenth Artwork", artist: "ตาล", href: "../page/drawingdetail.html?id=17" },
-            { type: "image", src: "../img/เป้อ/drawing/3D Geometry.jpg", title: "Nineteenth Artwork", artist: "เป้อ", href: "../page/drawingdetail.html?id=19" }
+            { type: "image", src: "../img/เป้อ/drawing/3DGeometry.jpg", title: "Nineteenth Artwork", artist: "เป้อ", href: "../page/drawingdetail.html?id=19" }
         ],
         graphic: [
             { type: "image", src: "../img/ชอน/gp1.jpg", title: "My First Artwork", artist: "ชอน", href: "../page/graphicdetail.html?id=01" },

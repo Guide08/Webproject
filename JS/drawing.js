@@ -147,7 +147,7 @@ const artworks = {
     },
 
     "19": {
-        image: "../img/เป้อ/drawing/3D Geometry.jpg",
+        image: "../img/เป้อ/drawing/3DGeometry.jpg",
         title: "Nineteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
