@@ -238,14 +238,14 @@ const artworks = {
 
 /* ARTIST AVATARS MAPPING */
 const artistAvatars = {
-    "ชอน": "../img/รูปภาพคน/ชอน.JPG",
-    "ซันย่า": "../img/รูปภาพคน/ซันย่า.JPG",
-    "ตาล": "../img/รูปภาพคน/ตาล.JPG",
-    "บิง": "../img/รูปภาพคน/บิง.JPG",
-    "ปอน": "../img/รูปภาพคน/ปอน.JPG",
-    "ซุปเปอร์": "../img/รูปภาพคน/เป้อ.JPG",
-    "เมเม่": "../img/รูปภาพคน/เมเม่.JPG",
-    "แฮม": "../img/รูปภาพคน/แฮม.JPG"
+    "ชอน": "../img/team/chon.JPG",
+    "ซันย่า": "../img/team/sunya1.jpg",
+    "ตาล": "../img/team/tan.jpg",
+    "บิง": "../img/team/bing2.jpg",
+    "ปอน": "../img/team/pond.jpg",
+    "ซุปเปอร์": "../img/team/per.jpg",
+    "เมเม่": "../img/team/meme.jpg",
+    "แฮม": "../img/team/ham.jpg"
 };
 
 function setArtistAvatar(imgEl, artistName) {

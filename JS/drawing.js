@@ -190,11 +190,11 @@ const artworks = {
 
 /* ARTIST AVATARS MAPPING */
 const artistAvatars = {
-    "ชอน": "../img/รูปภาพคน/ชอน.JPG",
-    "ซันย่า": "../img/รูปภาพคน/ซันย่า.JPG",
-    "ตาล": "../img/รูปภาพคน/ตาล.JPG",
-    "ซุปเปอร์": "../img/รูปภาพคน/เป้อ.JPG",
-    "เมเม่": "../img/รูปภาพคน/เมเม่.JPG"
+    "ชอน": "../img/team/chon.JPG",
+    "ซันย่า": "../img/team/sunya1.jpg",
+    "ตาล": "../img/team/tan.jpg",
+    "ซุปเปอร์": "../img/team/per.jpg",
+    "เมเม่": "../img/team/meme.jpg"
 };
 
 function setArtistAvatar(imgEl, artistName) {

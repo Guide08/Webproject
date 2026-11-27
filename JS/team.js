@@ -4,8 +4,8 @@ const teamRowsData = [
     [
         {
             name: "นางสาว รัฐธิดา เซ็นเสถียร",
-            shortName: "Web Structure/Data Analysis Report",
-            role: "CEO • Project Management",
+            shortName: "ซันย่า",
+            role: "Web Structure/Data Analysis Report",
             image: "../img/team/sunya1.jpg"
         },
         {

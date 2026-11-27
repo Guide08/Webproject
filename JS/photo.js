@@ -126,7 +126,7 @@ const artworks = {
 
 /* ARTIST AVATARS MAPPING */
 const artistAvatars = {
-    "ชอน": "../img/team/chon.jpg",
+    "ชอน": "../img/team/chon.JPG",
     "ตาล": "../img/team/tan.jpg",
     "บิง": "../img/team/bing.jpg",
     "ปอน": "../img/team/pond.jpg",

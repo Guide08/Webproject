@@ -87,10 +87,10 @@ const artworks = {
 
 /* ARTIST AVATARS MAPPING */
 const artistAvatars = {
-    "ชอน": "../img/team/chon.jpg",
+    "ชอน": "../img/team/chon.JPG",
     "ตอง": "../img/team/tong.jpg",
     "ตาล": "../img/team/tan.jpg",
-    "ปอน": "../img/team/pon.jpg",
+    "ปอน": "../img/team/pond.jpg",
     "ซุปเปอร์": "../img/team/per.jpg",
     "เมเม่": "../img/team/meme.jpg"
 };
