@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HOME</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../CSS/main.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="../asset/logo avatar mammoth.png" alt="Avatar Mammoth Logo" class="logo-icon">
+            <span>Avatar</span>
+        </div>
+
+        <div class="nav-right-group">
+            <div class="search-widget" id="searchWidget">
+                <div class="search-box" role="search">
+                    <input
+                        type="search"
+                        id="siteSearchInput"
+                        class="search-input"
+                        placeholder="search"
+                        aria-label="Search site"
+                        autocomplete="off"
+                    >
+                    <button type="button" id="searchTriggerBtn" class="search-btn" aria-label="Open or submit search">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+                </div>
+                <div class="search-results" id="searchResults" hidden></div>
+            </div>
+
+            <div class="nav-menu">
+                <a href="main.html" class="active">Home</a>
+                <a href="../page/Work.html">Work</a>
+                <a href="../page/Team.html">Team</a>
+                <a href="../page/Contact.html">Contact</a>
+            </div>
+        </div>
+
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="เปิดเมนู">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+        <div class="mobile-nav-overlay" id="mobileMenu">
+            <a href="#home">home</a>
+            <a href="#work">work</a>
+            <a href="#team">team</a>
+            <a href="#contact">contact</a>
+        </div>
+
+    <!-- Top-banner -->
+    <section class="Top-banner">
+        <h1>Your <span>Story</span> Deserves</h1>
+        <div class="headline-pill-wrap">
+            <h2>To be told right</h2>
+            <div class="banner-eyes" aria-hidden="true">
+                <div class="eye-socket eye-socket--left">
+                    <span class="eye-pupil"></span>
+                </div>
+                <div class="eye-socket eye-socket--right">
+                    <span class="eye-pupil"></span>
+                </div>
+            </div>
+        </div>
+        <h3>Let's Create Together !</h3>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" aria-label="Featured Artworks">
+        <div class="gallery-marquee">
+            <div class="gallery-track gallery-track--top" id="galleryTrackTop"></div>
+        </div>
+        <div class="gallery-marquee">
+            <div class="gallery-track gallery-track--bottom" id="galleryTrackBottom"></div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="experience">
+        <div class="section-title">
+            <small>Avatar Mammoth</small>
+            <h2>EXPERIENCE</h2>
+            <h3>& SPECIALISTS</h3>
+        </div>
+
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-6">
+                    <div class="experience-card">
+                        <h3>8+</h3>
+                        <h5>Years Experience</h5>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="experience-card">
+                        <h3>140+</h3>
+                        <h5>Works Projects Delivered</h5>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="experience-card">
+                        <h3>12</h3>
+                        <h5>Honors Design Awards</h5>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="experience-card">
+                        <h3>12</h3>
+                        <h5>Experts Creative Specialists</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOUR CORE DISCIPLINES -->
+    <section class="disciplines">
+        <div class="section-title">
+            <small>Avatar Mammoth</small>
+            <h2>Four Core</h2>
+            <h3>Disciplines</h3>
+        </div>
+
+        <div class="container">
+            <div class="disciplines-wheel-scene">
+                <div class="disciplines-wheel">
+
+                    <div class="discipline-item">
+                        <h3>Drawing</h3>
+                        <div class="discipline-line"></div>
+                        <div class="discipline-detail">
+                            <b>Illustration & Character Art</b>
+                        </div>
+                    </div>
+
+                    <div class="discipline-item">
+                        <h3>Graphic</h3>
+                        <div class="discipline-line"></div>
+                        <div class="discipline-detail">
+                            <b>Branding & Marketing Design</b>
+                        </div>
+                    </div>
+
+                    <div class="discipline-item">
+                        <h3>Motion</h3>
+                        <div class="discipline-line"></div>
+                        <div class="discipline-detail">
+                            <b>2D/3D Animation & Video</b>
+                        </div>
+                    </div>
+
+                    <div class="discipline-item">
+                        <h3>Photo</h3>
+                        <div class="discipline-line"></div>
+                        <div class="discipline-detail">
+                            <b>Commercial & Product Shoot</b>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="discipline-popup balloon-pop" id="disciplinePopup">
+                <div class="discipline-popup-header">
+                    <h3 id="popupTitle">Drawing</h3>
+                    <div class="discipline-line"></div>
+                    <div class="discipline-detail">
+                        <b id="popupBadge">Illustration & Character Art</b>
+                        <small id="popupTags">
+- Brand Mascot & Character &nbsp;&nbsp; • Commercial Storyboarding<br>
+- Digital Editorial Illustration
+                        </small>
+                    </div>
+                </div>
+
+                <div class="discipline-popup-body" id="popupGrid">
+                    <div class="discipline-work-slot">Artwork 01</div>
+                    <div class="discipline-work-slot">Artwork 02</div>
+                    <div class="discipline-work-slot">Artwork 03</div>
+                    <div class="discipline-work-slot">Artwork 04</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- TRUSTED BY -->
+    <section class="trusted">
+        <div class="trusted-title">
+            <small>Avatar Mammoth</small>
+            <h2>Trusted by</h2>
+            <h3>SME Founders</h3>
+            <h4>& Brand Teams</h4>
+        </div>
+
+        <div class="container">
+            <div class="review-stack" id="reviewStack">
+
+                <!-- แผ่นที่ 1 -->
+                <div class="review-card">
+                    <div class="review-icon">ⓑ</div>
+                    <p class="review-name">User 1225 — Brand Founder</p>
+                    <p class="review-text">
+                        Can Positively Say That Their Strongest Suit Is Marrying Brand Aesthetic With Graphic Design Visualisation.
+                    </p>
+                    <div class="review-bottom">
+                        <span class="scroll-pill">Scroll ↓</span>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- แผ่นที่ 2 -->
+                <div class="review-card">
+                    <div class="review-icon">✦</div>
+                    <p class="review-name">Kittipong S. — Marketing Lead</p>
+                    <p class="review-text">
+                        Amazing Attention To Detail And Fast Turnaround For Our Rebranding Campaign. Every Visual Felt Cohesive And Alive.
+                    </p>
+                    <div class="review-bottom">
+                        <span class="scroll-pill">Scroll ↓</span>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- แผ่นที่ 3 -->
+                <div class="review-card">
+                    <div class="review-icon">◈</div>
+                    <p class="review-name">Nicha W. — Creative Producer</p>
+                    <p class="review-text">
+                        Love How They Proactively Suggest Ideas And Take Full Ownership. The Motion Graphics Elevated Our Launch Video Beyond Expectations.
+                    </p>
+                    <div class="review-bottom">
+                        <span class="scroll-pill">Scroll ↓</span>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- แผ่นที่ 4 -->
+                <div class="review-card">
+                    <div class="review-icon">✎</div>
+                    <p class="review-name">Pimchanok T. — E-Commerce Owner</p>
+                    <p class="review-text">
+                        Their Custom Character Illustration Gave Our Packaging A Warm, Memorable Personality That Customers Immediately Fell In Love With.
+                    </p>
+                    <div class="review-bottom">
+                        <span class="scroll-pill">Scroll ↓</span>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- แผ่นที่ 5 -->
+                <div class="review-card">
+                    <div class="review-icon">◎</div>
+                    <p class="review-name">Thanakorn R. — Café & Lifestyle Brand</p>
+                    <p class="review-text">
+                        Crisp Commercial Product Photography With Clean Lighting And Composition. Our Social Engagement Doubled Right After Posting.
+                    </p>
+                    <div class="review-bottom">
+                        <span class="scroll-pill">Scroll ↓</span>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- แผ่นที่ 6 -->
+                <div class="review-card">
+                    <div class="review-icon">❖</div>
+                    <p class="review-name">Sirilak M. — Startup Co-Founder</p>
+                    <p class="review-text">
+                        Super Smooth Communication From Brief To Final Delivery. They Translated Rough Concepts Into Sharp, High-Impact Visual Storytelling.
+                    </p>
+                    <div class="review-bottom">
+                        <span class="scroll-pill">Scroll ↓</span>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                </div>
+
+                <!-- แผ่นที่ 7 -->
+                <div class="review-card">
+                    <div class="review-icon">★</div>
+                    <p class="review-name">Warisara P. — Brand Manager</p>
+                    <p class="review-text">
+                        Highly Recommended Creative Team! You Can Always Expect Something Fresh, Thoughtful, And Polished From Avatar Mammoth.
+                    </p>
+                    <div class="review-bottom">
+                        <span class="scroll-pill">Scroll ↓</span>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-logo">
+            <img src="../asset/logo avatar mammoth.png" alt="Avatar Mammoth Logo" class="logo-icon">
+            <b>Avatar</b>
+        </div>
+
+        <div class="footer-nav">
+            <b>Navigation</b>
+            <a href="main.html">Home</a>
+            <a href="work.html">Work</a>
+            <a href="team.html">Team</a>
+            <a href="#">Review</a>
+        </div>
+
+        <div class="footer-contact">
+            <b>Website</b>
+            <p>www.avatarmammoth.com</p>
+            <p>mail: Avatar@mammoth.com</p>
+            <p>◎ ◉ ⓕ ◎</p>
+        </div>
+
+        <div class="footer-address">
+            <b>Address</b>
+            <p>Thailand</p>
+        </div>
+
+        <div class="copyright">2026. ALL RIGHT RESERVED</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/ranstar.js"></script>
+    <script src="../JS/circle.js"></script>
+    <script src="../JS/rvcard.js"></script>
+    <script src="../JS/rotate.js"></script>
+    <script src="../JS/search.js"></script>
+    <script src="../JS/eyes.js"></script>
+    <script src="../js/home-gallary.js"></script>
+    <script src="../JS/discipline-works.js"></script>
+    <script src="/JS/nevmb.js"></script>
+
+</body>
+</html>
