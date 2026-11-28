@@ -71,9 +71,12 @@ body {
     transform: scale(1.05);
 }
 
-.brand-icon {
+.brand-icon,
+.brand img {
     width: 44px;
     height: 44px;
+    max-width: 44px;
+    max-height: 44px;
     background: #d9d9d9;
     border-radius: 50%;
     object-fit: cover;
@@ -82,7 +85,8 @@ body {
     transition: transform 0.4s ease, background 0.3s ease;
 }
 
-.brand:hover .brand-icon {
+.brand:hover .brand-icon,
+.brand:hover img {
     transform: rotate(15deg) scale(1.08);
     background: #b9e9ed;
 }
@@ -115,9 +119,12 @@ body {
     transition: 0.3s ease;
 }
 
-.logo-icon {
+.logo-icon,
+.logo img {
     width: 44px;
     height: 44px;
+    max-width: 44px;
+    max-height: 44px;
     object-fit: cover;
     border-radius: 50%;
     display: block;
@@ -125,9 +132,12 @@ body {
     transition: 0.4s ease;
 }
 
-.footer-logo .logo-icon {
+.footer-logo .logo-icon,
+.footer-logo img {
     width: 52px;
     height: 52px;
+    max-width: 52px;
+    max-height: 52px;
     min-width: 52px;
     min-height: 52px;
 }
@@ -137,7 +147,9 @@ body {
 }
 
 .logo:hover .logo-icon,
-.footer-logo:hover .logo-icon {
+.logo:hover img,
+.footer-logo:hover .logo-icon,
+.footer-logo:hover img {
     transform: rotate(15deg) scale(1.08);
 }
 
@@ -350,11 +362,17 @@ body {
     line-height: 12px;
 }
 
-.footer-icon {
-    width: 16px;
-    height: 16px;
+.footer-icon,
+.footer-brand img {
+    width: 24px;
+    height: 24px;
+    max-width: 24px;
+    max-height: 24px;
     background: #d9d9d9;
     border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
 }
 
 /* MOBILE */
@@ -372,9 +390,12 @@ body {
         gap: 6px;
     }
 
-    .brand-icon {
+    .brand-icon,
+    .brand img {
         width: 32px;
         height: 32px;
+        max-width: 32px;
+        max-height: 32px;
     }
 
     .brand-name strong {
@@ -454,7 +475,6 @@ body {
         font-size: clamp(22px, 6.5vw, 28px);
     }
 
-    /* บังคับให้การ์ดเรียงแถวละ 1 ใบ กว้างเต็มจอ และสูงขึ้น */
     .category-container {
         width: 100%;
         max-width: 100%;
