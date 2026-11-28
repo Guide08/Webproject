@@ -1301,3 +1301,16 @@ body.project-page {
     flex-wrap: wrap;
     gap: 10px;
 }
+
+@media (max-width: 620px) {
+    .drawing-card h2,
+    .photo-card h2,
+    .motion-card h2,
+    .graphic-card h2 {
+        font-size: 11.5px;
+        line-height: 18px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
