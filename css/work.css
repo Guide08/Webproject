@@ -15,6 +15,7 @@ body {
     width: 100%;
     min-height: 100%;
     font-family: 'Poppins', 'Noto Sans Thai', sans-serif;
+    overflow-x: hidden;
 }
 
 html::-webkit-scrollbar,
@@ -184,6 +185,83 @@ body {
     transform: translateY(-2px);
 }
 
+.hamburger-btn,
+.mobile-nav-overlay {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none !important;
+    }
+
+    .hamburger-btn {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        background: #f5fbfb;
+        border: 1px solid #cce8ea;
+        border-radius: 10px;
+        cursor: pointer;
+        position: relative;
+        z-index: 1001;
+    }
+
+    .hamburger-btn span {
+        width: 22px;
+        height: 2px;
+        background-color: #333333;
+        border-radius: 2px;
+        transition: 0.3s;
+    }
+
+    .mobile-nav-overlay {
+        display: flex;
+        position: fixed;
+        top: 75px;
+        left: 50%;
+        transform: translate(-50%, -15px);
+        width: 90%;
+        max-width: 360px;
+        height: auto;
+        padding: 28px 20px;
+        border-radius: 20px;
+        background: linear-gradient(135deg, #E2FFFF 0%, #FCFCD4 100%);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        z-index: 1000;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+    }
+
+    .mobile-nav-overlay.active {
+        opacity: 1;
+        visibility: visible;
+        transform: translate(-50%, 0);
+    }
+
+    .mobile-nav-overlay a {
+        text-decoration: none;
+        color: #1a1a1a;
+        font-size: 24px;
+        font-weight: 700;
+        text-transform: lowercase;
+        transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .mobile-nav-overlay a:hover {
+        color: #4f9aa8;
+        transform: scale(1.05);
+    }
+}
+
 /* CATEGORY SECTION */
 .category-section {
     padding: 12px 25px 31px;
@@ -279,6 +357,7 @@ body {
     border-radius: 50%;
 }
 
+/* MOBILE */
 @media (max-width: 576px) {
     .work-page {
         width: 100%;
@@ -286,46 +365,121 @@ body {
     }
 
     .work-navbar {
-        padding: 10px;
+        padding: 10px 14px;
     }
 
     .brand {
-        gap: 5px;
+        gap: 6px;
     }
 
     .brand-icon {
-        width: 30px;
-        height: 30px;
+        width: 32px;
+        height: 32px;
     }
 
     .brand-name strong {
-        font-size: 16px;
+        font-size: 17px;
     }
 
     .brand-name small {
         font-size: 10px;
     }
 
-    .nav-menu {
-        gap: 0;
-    }
-
-    .nav-menu a {
-        padding: 5px 8px;
-        font-size: 11px;
-    }
-
     .category-section {
-        padding: 20px 8px 30px;
+        padding: 18px 14px 28px;
     }
 
     .category-title {
-        margin-bottom: 22px;
+        margin-bottom: 14px;
+    }
+
+    .category-title small {
+        margin-right: 0;
+        padding-right: 110px;
+        font-size: 11px;
+    }
+
+    .category-title h1 {
+        font-size: clamp(34px, 9.5vw, 44px);
+    }
+
+    .category-title h2 {
+        margin: 2px 0 0;
+        padding-left: 72px;
+        font-size: clamp(20px, 6vw, 26px);
+    }
+
+    .category-container {
+        max-width: 100%;
     }
 
     .category-card {
-        min-height: 90px;
-        border-radius: 28px;
+        margin-top: 12px;
+        min-height: 76px;
+        padding: 12px 14px;
+        border-radius: 24px;
+        font-size: 13px;
+        letter-spacing: 0.06em;
+    }
+
+    .work-footer {
+        padding: 8px 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .category-section {
+        display: flex;
+        flex-direction: column;
+        padding: 20px 16px 28px;
+    }
+
+    .category-title {
+        margin-bottom: 18px;
+    }
+
+    .category-title small {
+        margin: 0;
+        padding-right: 115px;
         font-size: 12px;
+    }
+
+    .category-title h1 {
+        font-size: clamp(38px, 10vw, 48px);
+    }
+
+    .category-title h2 {
+        margin: 2px 0 0;
+        padding-left: 85px;
+        font-size: clamp(22px, 6.5vw, 28px);
+    }
+
+    /* บังคับให้การ์ดเรียงแถวละ 1 ใบ กว้างเต็มจอ และสูงขึ้น */
+    .category-container {
+        width: 100%;
+        max-width: 100%;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .category-container .row,
+    .category-container [class*="col-"] {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .category-card {
+        width: 100% !important;
+        min-height: 112px !important;
+        margin-top: 0 !important;
+        border-radius: 28px;
+        font-size: 16px !important;
+        letter-spacing: 0.1em;
     }
 }

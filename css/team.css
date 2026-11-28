@@ -41,8 +41,11 @@ body {
     padding: clamp(14px, 2vw, 24px) clamp(20px, 4vw, 56px);
     border-bottom: 1px solid #d7eef2;
     background: #ffffff;
-    position: relative;
-    z-index: 10;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(12px);
+    transition: 0.3s ease;
 }
 
 .brand {
@@ -51,6 +54,7 @@ body {
     gap: 12px;
     text-decoration: none;
     color: #111111;
+    white-space: nowrap;
 }
 
 .brand-icon,
@@ -121,6 +125,84 @@ body {
 
 .nav-menu a:hover {
     transform: translateY(-2px);
+}
+
+.hamburger-btn,
+.mobile-nav-overlay {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none !important;
+    }
+
+    .hamburger-btn {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        background: #f5fbfb;
+        border: 1px solid #cce8ea;
+        border-radius: 10px;
+        cursor: pointer;
+        position: relative;
+        z-index: 1001;
+        flex-shrink: 0;
+    }
+
+    .hamburger-btn span {
+        width: 22px;
+        height: 2px;
+        background-color: #333333;
+        border-radius: 2px;
+        transition: 0.3s;
+    }
+
+    .mobile-nav-overlay {
+        display: flex;
+        position: fixed;
+        top: 75px;
+        left: 50%;
+        transform: translate(-50%, -15px);
+        width: 90%;
+        max-width: 360px;
+        height: auto;
+        padding: 28px 20px;
+        border-radius: 20px;
+        background: linear-gradient(135deg, #E2FFFF 0%, #FCFCD4 100%);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        z-index: 1000;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+    }
+
+    .mobile-nav-overlay.active {
+        opacity: 1;
+        visibility: visible;
+        transform: translate(-50%, 0);
+    }
+
+    .mobile-nav-overlay a {
+        text-decoration: none;
+        color: #1a1a1a;
+        font-size: 24px;
+        font-weight: 700;
+        text-transform: lowercase;
+        transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .mobile-nav-overlay a:hover {
+        color: #4f9aa8;
+        transform: scale(1.05);
+    }
 }
 
 /* HEADER */
@@ -574,8 +656,25 @@ body {
 
 @media (max-width: 576px) {
     .team-navbar {
-        flex-direction: column;
-        gap: 12px;
+        padding: 10px;
+    }
+
+    .brand {
+        gap: 5px;
+    }
+
+    .brand-icon,
+    .project-logo-icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .brand-name strong {
+        font-size: 16px;
+    }
+
+    .brand-name small {
+        font-size: 10px;
     }
 
     .team-title-sub {

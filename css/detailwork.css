@@ -8,6 +8,21 @@
     font-family: 'Poppins', 'Noto Sans Thai', sans-serif;
 }
 
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+
 .project-page {
     display: flex;
     flex-direction: column;
@@ -94,8 +109,10 @@
     display: flex;
     flex-direction: column;
     flex: 1;
-    width: clamp(520px, 40vw, 760px);
-    margin: clamp(20px, 4vh, 30px) auto 18px;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: clamp(18px, 3.5vh, 30px) clamp(16px, 4vw, 24px) 18px;
 }
 
 /* PROJECT IMAGE */
@@ -104,7 +121,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 90%;
+    width: 100%;
+    max-width: 540px;
     aspect-ratio: 4/3;
     margin: 0 auto;
     overflow: hidden;
@@ -141,27 +159,29 @@
 
 /* PROJECT INFORMATION */
 .project-info {
-    padding: clamp(5px, 1vw, 12px);
+    padding: clamp(10px, 1.5vw, 14px) 2px 0;
 }
 
 .project-info h1 {
     margin: 0;
     color: #519eaa;
-    font-size: clamp(28px, 4vw, 36px);
+    font-size: clamp(26px, 4vw, 36px);
     font-weight: bold;
 }
 
 .project-category {
     display: inline-block;
-    padding: clamp(2px, 0.3vw, 5px) clamp(7px, 1vw, 12px);
+    margin-top: 6px;
+    padding: clamp(3px, 0.4vw, 5px) clamp(8px, 1vw, 12px);
     border-radius: 20px;
     background: #f2b5c3;
     color: #fff;
-    font-size: clamp(8px, 0.8vw, 12px);
+    font-size: clamp(9px, 0.9vw, 12px);
+    font-weight: 600;
 }
 
 .project-concept {
-    margin: clamp(10px, 1.5vw, 20px) 0;
+    margin: clamp(10px, 1.5vw, 18px) 0;
     color: #ad7969;
     font-size: clamp(13px, 1.5vw, 20px);
     font-style: italic;
@@ -170,8 +190,8 @@
 .project-lines {
     display: flex;
     flex-direction: column;
-    gap: clamp(10px, 1.5vw, 20px);
-    margin-bottom: clamp(15px, 2vw, 25px);
+    gap: clamp(10px, 1.5vw, 18px);
+    margin-bottom: clamp(14px, 2vw, 22px);
 }
 
 .project-lines span {
@@ -186,15 +206,15 @@
     display: flex;
     align-items: center;
     min-height: clamp(75px, 10vw, 125px);
-    padding: clamp(7px, 1.2vw, 15px);
+    padding: clamp(10px, 1.4vw, 15px);
     border: 1px solid #c99b9b;
     border-radius: clamp(15px, 2.5vw, 25px);
     background: #fbd2dc;
 }
 
 .artist-avatar {
-    width: clamp(50px, 8vw, 100px);
-    height: clamp(50px, 8vw, 100px);
+    width: clamp(52px, 8vw, 100px);
+    height: clamp(52px, 8vw, 100px);
     flex-shrink: 0;
     border-radius: 50%;
     background: #d9d9d9;
@@ -211,7 +231,8 @@
 
 .artist-info {
     min-width: 0;
-    margin-left: clamp(8px, 1.5vw, 18px);
+    margin-left: clamp(10px, 1.5vw, 18px);
+    padding-right: 110px;
 }
 
 .artist-info h2 {
@@ -224,23 +245,23 @@
 .artist-info p {
     margin: 0;
     color: #ad7969;
-    font-size: clamp(10px, 1.2vw, 16px);
+    font-size: clamp(11px, 1.2vw, 16px);
     font-style: italic;
 }
 
 .email-button {
     position: absolute;
-    right: clamp(5px, 1vw, 10px);
-    bottom: clamp(5px, 1vw, 10px);
+    right: clamp(8px, 1.2vw, 12px);
+    bottom: clamp(8px, 1.2vw, 12px);
     display: flex;
     align-items: center;
     gap: clamp(5px, 1vw, 10px);
-    padding: clamp(4px, 0.8vw, 9px) clamp(8px, 1.5vw, 16px);
+    padding: clamp(5px, 0.8vw, 9px) clamp(10px, 1.5vw, 16px);
     border: 1px solid #519eaa;
     border-radius: 25px;
     background: #fff;
     color: #f2aebb;
-    font-size: clamp(9px, 1.1vw, 15px);
+    font-size: clamp(10px, 1.1vw, 15px);
     font-weight: bold;
     text-decoration: none;
     white-space: nowrap;
@@ -249,7 +270,7 @@
 
 .email-button b {
     color: #ad7969;
-    font-size: clamp(17px, 2.5vw, 28px);
+    font-size: clamp(16px, 2.5vw, 28px);
 }
 
 .email-button:hover {
@@ -262,16 +283,18 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: clamp(8px, 2vw, 20px);
-    margin: clamp(15px, 2.5vw, 25px) -8%;
+    gap: 10px;
+    width: 100%;
+    margin-top: auto;
+    padding-top: 24px;
 }
 
 .arrow-button {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: clamp(30px, 4vw, 48px);
-    height: clamp(30px, 4vw, 48px);
+    width: clamp(34px, 4vw, 48px);
+    height: clamp(34px, 4vw, 48px);
     flex-shrink: 0;
     border: 1px solid #9adce3;
     border-radius: 50%;
@@ -321,12 +344,12 @@
     justify-content: space-between;
     flex-shrink: 0;
     width: 100%;
-    min-height: clamp(36px, 5vh, 60px);
+    min-height: clamp(40px, 5vh, 60px);
     margin-top: auto;
-    padding: clamp(5px, 1vw, 12px) clamp(10px, 2vw, 25px);
+    padding: clamp(8px, 1.2vw, 12px) clamp(12px, 2vw, 25px);
     background: #ffffdc;
     color: #519eaa;
-    font-size: clamp(9px, 0.8vw, 13px);
+    font-size: clamp(10px, 0.9vw, 13px);
 }
 
 .project-footer div {
@@ -336,15 +359,8 @@
 }
 
 .footer-logo-icon {
-    width: clamp(17px, 2vw, 28px);
-    height: clamp(17px, 2vw, 28px);
-}
-
-/* RESPONSIVE */
-@media (max-width: 900px) {
-    .project-content {
-        width: 75%;
-    }
+    width: clamp(20px, 2.2vw, 28px);
+    height: clamp(20px, 2.2vw, 28px);
 }
 
 /* MOBILE */
@@ -364,16 +380,17 @@
     }
 
     .project-content {
-        width: 90%;
-        margin-top: 25px;
+        width: 100%;
+        padding: 18px 14px 16px;
     }
 
     .project-image {
-        width: 85%;
+        width: 100%;
+        max-width: 100%;
     }
 
     .project-info h1 {
-        font-size: clamp(28px, 6vw, 34px);
+        font-size: clamp(26px, 6vw, 32px);
     }
 
     .artist-card {
@@ -381,29 +398,34 @@
     }
 
     .artist-avatar {
-        width: 60px;
-        height: 60px;
+        width: 58px;
+        height: 58px;
+    }
+
+    .artist-info {
+        padding-right: 105px;
     }
 
     .artist-info h2 {
-        font-size: 17px;
+        font-size: 16px;
     }
 
     .email-button {
-        gap: 5px;
-        padding: 4px 9px;
+        gap: 4px;
+        padding: 4px 8px;
         font-size: 10px;
     }
 
     .email-button b {
-        font-size: 19px;
+        font-size: 17px;
     }
 
     .project-navigation {
-        margin: 18px 0;
+        margin-top: auto;
+        padding-top: 24px;
     }
 
     .back-category {
-        font-size: 14px;
+        font-size: 13px;
     }
 }

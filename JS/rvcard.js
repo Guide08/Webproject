@@ -1,5 +1,5 @@
-window.addEventListener("load", () => {
-    const stack = document.getElementById("reviewStack");
+document.addEventListener("DOMContentLoaded", () => {
+    const stack = document.getElementById("review") || document.getElementById("reviewStack");
     if (!stack) return;
 
     let isAnimating = false;
@@ -7,8 +7,9 @@ window.addEventListener("load", () => {
 
     function flipTopCard() {
         if (isAnimating) return;
-        const topCard = stack.querySelector(".review-card:first-child");
-        if (!topCard) return;
+        const cards = stack.querySelectorAll(".review-card");
+        const topCard = cards[0];
+        if (!topCard || cards.length <= 1) return;
 
         isAnimating = true;
         topCard.classList.add(goLeft ? "fly-left" : "fly-right");
