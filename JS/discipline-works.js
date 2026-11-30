@@ -8,7 +8,7 @@
         ],
         graphic: [
             { type: "image", src: "../img/chon/gp1.jpg", title: "My First Artwork", artist: "ชอน", href: "../page/graphicdetail.html?id=01" },
-            { type: "image", src: "../img/sunya/Character/gp2.jpg", title: "Fourth Artwork", artist: "ซันย่า", href: "../page/graphicdetail.html?id=04" },
+            { type: "image", src: "../img/ham/gp5.png", title: "Distorted Artwork", artist: "แฮม", href: "../page/graphicdetail.html?id=29" },
             { type: "image", src: "../img/tan/pic/graphic/gp1.jpg", title: "Sixth Artwork", artist: "ตาล", href: "../page/graphicdetail.html?id=06" },
             { type: "image", src: "../img/bing/pic/gp1.png", title: "Tenth Artwork", artist: "บิง", href: "../page/graphicdetail.html?id=10" }
         ],

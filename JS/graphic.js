@@ -228,7 +228,7 @@ const artworks = {
 
     "29": {
         image: "../img/ham/gp5.png",
-        title: "Twenty-Ninth Artwork",
+        title: "Distorted Artwork",
         category: "GRAPHIC",
         concept: "Creative inspiration",
         artist: "แฮม"
