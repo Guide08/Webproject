@@ -123,7 +123,7 @@ const artworks = {
     },
 
     "16": {
-        image: "../img/sunya/Drawing/วาดเขียนภาพ.jpg",
+        image: "../img/sunya/Drawing/drawpic.jpg",
         title: "Sixteenth Artwork",
         category: "DRAWING",
         concept: "Creative inspiration",
