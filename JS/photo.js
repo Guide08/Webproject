@@ -12,7 +12,7 @@ const artworks = {
 
     "02": {
         image: "../img/tan/pic/photo/photo1.jpg",
-        title: "Second Artwork",
+        title: "Giving (The Banana Metaphor)",
         category: "Graphic Design",
         concept: "Another artwork concept",
         artist: "ตาล"
@@ -20,7 +20,7 @@ const artworks = {
 
     "03": {
         image: "../img/tan/pic/photo/photo2.jpg",
-        title: "Third Artwork",
+        title: "Joy in Motion",
         category: "DRAWING",
         concept: "Creative inspiration",
         artist: "ตาล"

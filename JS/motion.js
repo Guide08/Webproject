@@ -23,7 +23,7 @@ const artworks = {
     "03": {
         video: "../img/tan/pic/motion/motion1.mp4",
         poster: "",
-        title: "Third Motion Work",
+        title: " Geometric Loop Motion Graphic",
         category: "MOTION",
         concept: "A third motion concept",
         artist: "ตาล"
@@ -32,7 +32,7 @@ const artworks = {
     "04": {
         video: "../img/tan/pic/motion/motion2.mp4",
         poster: "",
-        title: "Fourth Motion Work",
+        title: "Multiple Visions (Building Projection Mapping)",
         category: "MOTION",
         concept: "Motion design concept",
         artist: "ตาล"

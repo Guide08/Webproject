@@ -132,7 +132,7 @@ const artworks = {
 
     "17": {
         image: "../img/tan/pic/drawing/Box.jpg",
-        title: "Seventeenth Artwork",
+        title: "Paper box and lid",
         category: "DRAWING",
         concept: "Creative inspiration",
         artist: "ตาล"
@@ -140,7 +140,7 @@ const artworks = {
 
     "18": {
         image: "../img/tan/pic/drawing/Plate_Glass_Fork.jpg",
-        title: "Eighteenth Artwork",
+        title: "Tableware",
         category: "DRAWING",
         concept: "Creative inspiration",
         artist: "ตาล"
@@ -172,7 +172,7 @@ const artworks = {
 
     "22": {
         image: "../img/meme/pic/draw1.jpg",
-        title: "Twenty-Second Artwork",
+        title: "Geometric shapes",
         category: "DRAWING",
         concept: "Creative inspiration",
         artist: "เมเม่"
@@ -180,7 +180,7 @@ const artworks = {
 
     "23": {
         image: "../img/meme/pic/draw2.jpg",
-        title: "Twenty-Third Artwork",
+        title: "Painting real",
         category: "DRAWING",
         concept: "Creative inspiration",
         artist: "เมเม่"

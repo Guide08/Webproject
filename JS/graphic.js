@@ -44,7 +44,7 @@ const artworks = {
 
     "06": {
         image: "../img/tan/pic/graphic/gp1.jpg",
-        title: "Sixth Artwork",
+        title: "FIET 60th Anniversary Logo",
         category: "GRAPHIC",
         concept: "Creative inspiration",
         artist: "ตาล"
@@ -52,7 +52,7 @@ const artworks = {
 
     "07": {
         image: "../img/tan/pic/graphic/gp2.png",
-        title: "Seventh Artwork",
+        title: "Precious Valentines Editorial Poster",
         category: "GRAPHIC",
         concept: "Creative inspiration",
         artist: "ตาล"
@@ -60,7 +60,7 @@ const artworks = {
 
     "08": {
         image: "../img/tan/pic/graphic/gp3.jpg",
-        title: "Eighth Artwork",
+        title: "Alien Mascot Character Sheet",
         category: "GRAPHIC",
         concept: "Creative inspiration",
         artist: "ตาล"
@@ -68,7 +68,7 @@ const artworks = {
 
     "09": {
         image: "../img/tan/pic/graphic/gp4.png",
-        title: "Ninth Artwork",
+        title: "CMM PPT Souvenir Packaging Design",
         category: "GRAPHIC",
         concept: "Creative inspiration",
         artist: "ตาล"
@@ -156,7 +156,7 @@ const artworks = {
 
     "20": {
         image: "../img/meme/pic/gp1.png",
-        title: "Twentieth Artwork",
+        title: "Blessd of me",
         category: "GRAPHIC",
         concept: "Creative inspiration",
         artist: "เมเม่"
@@ -164,7 +164,7 @@ const artworks = {
 
     "21": {
         image: "../img/meme/pic/gp2.png",
-        title: "Twenty-First Artwork",
+        title: " Semi-real girl",
         category: "GRAPHIC",
         concept: "Creative inspiration",
         artist: "เมเม่"
@@ -172,7 +172,7 @@ const artworks = {
 
     "22": {
         image: "../img/meme/pic/gp3.png",
-        title: "Twenty-Second Artwork",
+        title: "Multi & ppt",
         category: "GRAPHIC",
         concept: "Creative inspiration",
         artist: "เมเม่"
@@ -180,7 +180,7 @@ const artworks = {
 
     "23": {
         image: "../img/meme/pic/gp4.png",
-        title: "Twenty-Third Artwork",
+        title: "Tooth fairy",
         category: "GRAPHIC",
         concept: "Creative inspiration",
         artist: "เมเม่"
@@ -188,7 +188,7 @@ const artworks = {
 
     "24": {
         image: "../img/meme/pic/gp5.png",
-        title: "Twenty-Fourth Artwork",
+        title: " Dopamine design",
         category: "GRAPHIC",
         concept: "Creative inspiration",
         artist: "เมเม่"
