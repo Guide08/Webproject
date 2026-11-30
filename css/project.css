@@ -1,7 +1,7 @@
 :root {
     --project-teal: #4b9eac;
     --project-teal-light: #e7ffff;
-    --project-aqua: #dfffff;
+    --project-aqua: rgba(223, 255, 255, 0.4); 
     --project-pink: #f5b9bd;
     --project-brown: #a77d6c;
     --project-footer: #ffffd5;
@@ -1314,3 +1314,4 @@ body.project-page {
         text-overflow: ellipsis;
     }
 }
+

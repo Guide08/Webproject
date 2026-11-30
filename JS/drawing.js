@@ -1,5 +1,28 @@
 /* DRAWING DATA */
 
+if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+}
+
+function scrollToVeryTop() {
+    const htmlEl = document.documentElement;
+    const prevBehavior = htmlEl.style.scrollBehavior;
+    htmlEl.style.scrollBehavior = "auto";
+
+    window.scrollTo(0, 0);
+    htmlEl.scrollTop = 0;
+    document.body.scrollTop = 0;
+
+    requestAnimationFrame(() => {
+        window.scrollTo(0, 0);
+        htmlEl.scrollTop = 0;
+        document.body.scrollTop = 0;
+        htmlEl.style.scrollBehavior = prevBehavior;
+    });
+}
+
+window.addEventListener("pageshow", scrollToVeryTop);
+
 const artworks = {
 
     "01": {
@@ -224,6 +247,8 @@ function setArtistAvatar(imgEl, artistName) {
 
 /* LOAD ARTWORK & PAGINATION */
 document.addEventListener("DOMContentLoaded", () => {
+    scrollToVeryTop();
+
     const params = new URLSearchParams(window.location.search);
     const id = params.get("id");
 
@@ -235,6 +260,8 @@ document.addEventListener("DOMContentLoaded", () => {
         const currentIndex = ids.indexOf(currentId);
         const artwork = artworks[currentId];
 
+        detailImage.decoding = "async";
+        detailImage.fetchPriority = "high";
         detailImage.src = artwork.image;
         document.getElementById("detail-title").textContent = artwork.title;
         document.getElementById("detail-category").textContent = artwork.category;
@@ -263,38 +290,67 @@ document.addEventListener("DOMContentLoaded", () => {
         const artworkList = Object.entries(artworks).sort((a, b) => a[0].localeCompare(b[0]));
         const itemsPerPage = 9; // ล็อกหน้าละ 9 ผลงาน (3x3)
         const totalPages = Math.ceil(artworkList.length / itemsPerPage);
+        const initialPage = parseInt(params.get("page"), 10) || 1;
         let currentPage = 1;
 
-        function renderPage(page) {
+        function cancelPendingImages() {
+            gallery.querySelectorAll("img").forEach((img) => {
+                if (!img.complete) {
+                    img.src = "";
+                }
+            });
+        }
+
+        function renderPage(page, updateUrl = true, shouldScrollTop = false) {
+            cancelPendingImages();
+
             currentPage = Math.max(1, Math.min(page, totalPages));
             const start = (currentPage - 1) * itemsPerPage;
             const end = start + itemsPerPage;
             const pageItems = artworkList.slice(start, end);
 
-            gallery.innerHTML = pageItems.map(([artId, art], index) => {
-                const isHeroImage = index === 0;
-                const imgLoadingAttr = isHeroImage
+            if (updateUrl) {
+                const url = new URL(window.location);
+                if (currentPage === 1) {
+                    url.searchParams.delete("page");
+                } else {
+                    url.searchParams.set("page", currentPage);
+                }
+                window.history.replaceState({}, "", url);
+            }
+
+            const fragment = document.createDocumentFragment();
+
+            pageItems.forEach(([artId, art], index) => {
+                const isTopRow = index < 3;
+                const imgLoadingAttr = isTopRow
                     ? 'decoding="async" fetchpriority="high"'
                     : 'loading="lazy" decoding="async"';
 
-                return `
-                    <div class="col">
-                        <a href="drawingdetail.html?id=${artId}" class="drawing-card">
-                            <div class="drawing-image">
-                                <img src="${art.image}" alt="${art.title}" ${imgLoadingAttr}>
-                                <span>${art.category}</span>
-                            </div>
-                            <h2>${art.title}</h2>
-                            <div class="drawing-tags">
-                                <span>${art.category}</span>
-                                <span>${art.artist}</span>
-                            </div>
-                        </a>
-                    </div>
+                const col = document.createElement("div");
+                col.className = "col";
+                col.innerHTML = `
+                    <a href="drawingdetail.html?id=${artId}" class="drawing-card">
+                        <div class="drawing-image">
+                            <img src="${art.image}" alt="${art.title}" ${imgLoadingAttr}>
+                            <span>${art.category}</span>
+                        </div>
+                        <h2>${art.title}</h2>
+                        <div class="drawing-tags">
+                            <span>${art.category}</span>
+                            <span>${art.artist}</span>
+                        </div>
+                    </a>
                 `;
-            }).join("");
+                fragment.appendChild(col);
+            });
 
+            gallery.replaceChildren(fragment);
             renderControls();
+
+            if (shouldScrollTop) {
+                scrollToVeryTop();
+            }
         }
 
         function renderControls() {
@@ -303,7 +359,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
             pagination.style.display = "flex";
-            pagination.innerHTML = "";
+            const navFragment = document.createDocumentFragment();
 
             // ปุ่มลูกศรย้อนกลับ (<)
             const prevBtn = document.createElement("button");
@@ -314,11 +370,10 @@ document.addEventListener("DOMContentLoaded", () => {
             prevBtn.disabled = currentPage === 1;
             prevBtn.addEventListener("click", () => {
                 if (currentPage > 1) {
-                    renderPage(currentPage - 1);
-                    gallery.scrollIntoView({ behavior: "smooth", block: "start" });
+                    renderPage(currentPage - 1, true, true);
                 }
             });
-            pagination.appendChild(prevBtn);
+            navFragment.appendChild(prevBtn);
 
             // ปุ่มเลขหน้า (1, 2, 3, ...)
             for (let i = 1; i <= totalPages; i++) {
@@ -330,11 +385,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 if (i === currentPage) pageBtn.setAttribute("aria-current", "page");
                 pageBtn.addEventListener("click", () => {
                     if (i !== currentPage) {
-                        renderPage(i);
-                        gallery.scrollIntoView({ behavior: "smooth", block: "start" });
+                        renderPage(i, true, true);
                     }
                 });
-                pagination.appendChild(pageBtn);
+                navFragment.appendChild(pageBtn);
             }
 
             // ปุ่มลูกศรถัดไป (>)
@@ -346,14 +400,15 @@ document.addEventListener("DOMContentLoaded", () => {
             nextBtn.disabled = currentPage === totalPages;
             nextBtn.addEventListener("click", () => {
                 if (currentPage < totalPages) {
-                    renderPage(currentPage + 1);
-                    gallery.scrollIntoView({ behavior: "smooth", block: "start" });
+                    renderPage(currentPage + 1, true, true);
                 }
             });
-            pagination.appendChild(nextBtn);
+            navFragment.appendChild(nextBtn);
+
+            pagination.replaceChildren(navFragment);
         }
 
-        renderPage(1);
+        renderPage(initialPage, false, false);
     }
 });
 
