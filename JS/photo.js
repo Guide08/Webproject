@@ -5,120 +5,120 @@ const artworks = {
     "01": {
         image: "../img/chon/photo1.jpg",
         title: "First Artwork",
-        category: "GRAPHIC DESIGN",
-        concept: "inspiration and concept",
+        category: "PHOGRAPHY",
+        concept: "A long-exposure photograph capturing fluid trails of golden-white light swirling around a central figure at dusk. By blending slow shutter control with expressive motion, this piece transforms simple light movement into dynamic visual energy against a calm park backdrop.",
         artist: "ชอน"
     },
 
     "02": {
         image: "../img/tan/pic/photo/photo1.jpg",
         title: "Giving (The Banana Metaphor)",
-        category: "Graphic Design",
-        concept: "Another artwork concept",
+        category: "PHOGRAPHY",
+        concept: "A low-key conceptual portrait pairing dramatic studio-style lighting with an unexpected, humorous everyday moment. Using a shallow depth of field to keep the peeled banana crisp while softly blurring the expression behind it, this shot balances technical control with lighthearted personality.",
         artist: "ตาล"
     },
 
     "03": {
         image: "../img/tan/pic/photo/photo2.jpg",
         title: "Joy in Motion",
-        category: "DRAWING",
-        concept: "Creative inspiration",
+        category: "PHOGRAPHY",
+        concept: "A candid outdoor photograph capturing genuine laughter and mid-air movement on playground swings. Using a fast shutter speed to freeze dynamic diagonal lines in warm afternoon light, this shot preserves the effortless joy of youth and friendship.",
         artist: "ตาล"
     },
 
     "04": {
         image: "../img/bing/pic/photo1.png",
         title: "Fourth Artwork",
-        category: "DRAWING",
-        concept: "Innovative concept",
+        category: "PHOGRAPHY",
+        concept: "A promotional photograph and graphic composition capturing a student standing at the threshold of the Faculty of Industrial Education and Technology. Shot from a low symmetrical angle with selective blue accents and bold white typography, the piece symbolizes ambition, discovery, and the beginning of a creative journey in multimedia.",
         artist: "บิง"
     },
 
     "05": {
         image: "../img/bing/pic/photo2.jpg",
         title: "Fifth Artwork",
-        category: "DRAWING",
-        concept: "Unique concept",
+        category: "PHOGRAPHY",
+        concept: "An architectural and landscape photograph capturing a wooden gable-roofed building nestled among evergreens under a soft overcast sky. Guided by a stone pathway and natural earth tones, the composition evokes stillness, warmth, and a peaceful escape into nature.",
         artist: "บิง"
     },
 
     "06": {
         image: "../img/bing/pic/photo3.jpg",
         title: "Sixth Artwork",
-        category: "DRAWING",
-        concept: "Creative inspiration",
+        category: "PHOGRAPHY",
+        concept: "A close-up still life photograph capturing holiday table decor—white pillar candles, evergreen branches, pinecones, and bright red berries—set against a softly blurred garden backdrop. Shot at 115mm with a shallow depth of field, the composition blends natural textures and festive colors into a calm, inviting seasonal mood.",
         artist: "บิง"
     },
 
     "07": {
         image: "../img/bing/pic/photo4.jpg",
         title: "Seventh Artwork",
-        category: "DRAWING",
-        concept: "Creative inspiration",
+        category: "PHOGRAPHY",
+        concept: "A wide-angle outdoor photograph capturing a wooden-framed dining pavilion decorated with red ribbons, wreaths, and miniature red barns amidst a lush garden. Shot from a low 23mm perspective under a soft overcast sky, the composition blends structural depth with warm holiday charm.",
         artist: "บิง"
     },
 
     "08": {
         image: "../img/pond/Photo/photo1.jpg",
         title: "Eighth Artwork",
-        category: "DRAWING",
-        concept: "Creative inspiration",
+        category: "PHOGRAPHY",
+        concept: "two people resting back-to-back against the same tree trunk on a quiet afternoon. Framed by geometric pathways, deep green grass, and a nostalgic film-inspired tone with a classic date stamp, the image reflects quiet companionship and everyday stillness.",
         artist: "ปอน"
     },
 
     "09": {
         image: "../img/pond/Photo/photo2.jpg",
         title: "Ninth Artwork",
-        category: "DRAWING",
-        concept: "Creative inspiration",
+        category: "PHOGRAPHY",
+        concept: "A night photograph contrasting the illuminated spires and roofs of the Grand Palace against a pitch-black sky and passing city traffic. Framed by hanging warm lights in the foreground and a passing tuk-tuk below, the composition captures the quiet dialogue between timeless cultural heritage and modern urban life.",
         artist: "ปอน"
     },
 
     "10": {
         image: "../img/pond/Photo/photo3.jpg",
         title: "Tenth Artwork",
-        category: "DRAWING",
-        concept: "Creative inspiration",
+        category: "PHOGRAPHY",
+        concept: "a tree-lined avenue draped in cascading warm fairy lights beneath a vast dark sky. Guided by converging rows of illuminated trees, passing traffic, and a red traffic signal in the foreground, the composition blends festive urban energy with quiet nocturnal depth.",
         artist: "ปอน"
     },
 
     "11": {
         image: "../img/pond/Photo/photo4.jpg",
         title: "Eleventh Artwork",
-        category: "DRAWING",
-        concept: "Creative inspiration",
+        category: "PHOGRAPHY",
+        concept: "the illuminated spires, stupas, and traditional roofs of the Grand Palace across a dark, expansive lawn. Framed between a pitch-black sky and silhouetted trees in the foreground, the composition highlights timeless architectural grandeur in tranquil nocturnal stillness.",
         artist: "ปอน"
     },
 
     "12": {
         image: "../img/per/Photo/photo1.jpg",
         title: "Twelfth Artwork",
-        category: "DRAWING",
-        concept: "Creative inspiration",
+        category: "PHOGRAPHY",
+        concept: "A dramatic conceptual portrait capturing the tension between ambition and adversity. Lit through atmospheric smoke against deep shadows, a student reaches upward for a red-ribboned diploma while unseen hands pull from the darkness below—symbolizing resilience, pressure, and the determination to overcome obstacles.",
         artist: "ซุปเปอร์"
     },
 
     "13": {
         image: "../img/per/Photo/photo2.jpg",
         title: "Thirteenth Artwork",
-        category: "DRAWING",
-        concept: "Creative inspiration",
+        category: "PHOGRAPHY",
+        concept: "A high-shutter action photograph freezing a playful mid-air kick-off between two friends along a bright campus hallway. Framed by glass partitions and softly blurred background activity, the shot captures energetic movement, sharp timing, and lighthearted camaraderie.",
         artist: "ซุปเปอร์"
     },
 
     "14": {
         image: "../img/per/Photo/photo3.jpg",
         title: "Fourteenth Artwork",
-        category: "DRAWING",
-        concept: "Creative inspiration",
+        category: "PHOGRAPHY",
+        concept: "A panning photograph capturing a rider pedaling a compact red bicycle across a bright indoor hallway. By tracking the moving subject against a streak-blurred backdrop of colorful walls and boards, the shot conveys speed, playful energy, and crisp motion control.",
         artist: "ซุปเปอร์"
     },
 
     "15": {
         image: "../img/ham/photo1.png",
         title: "Fifteenth Artwork",
-        category: "DRAWING",
-        concept: "Creative inspiration",
+        category: "PHOGRAPHY",
+        concept: "A close-up night photograph capturing vibrant magenta blossoms and green buds rising along a vertical stem against a pitch-black background. Crisp illumination highlights delicate petal textures and rich color contrast, turning a quiet botanical detail into a striking focal study.",
         artist: "แฮม"
     }
 

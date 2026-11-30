@@ -7,7 +7,7 @@ const artworks = {
         poster: "",
         title: "First Motion Work",
         category: "MOTION",
-        concept: "inspiration and concept",
+        concept: "A nine-second motion graphic piece introducing \"SPACE 2026 MULTI DESIGN SPACE BY CMM\" through cosmic visuals, glowing stars, and bold kinetic typography. Framed in a striking horizontal band across a dark canvas, the animation blends space-inspired imagery with vibrant violet tones to highlight creative energy and multimedia identity.",
         artist: "ชอน"
     },
 
@@ -16,7 +16,7 @@ const artworks = {
         poster: "",
         title: "Second Motion Work",
         category: "MOTION",
-        concept: "Another motion concept",
+        concept: "A vertical abstract motion graphic piece featuring vibrant neon stars, bursts, and curving dashed paths set against a pitch-black background. Driven by playful geometry and high-contrast color energy, the animation explores rhythmic movement, visual flow, and dynamic 2D timing.",
         artist: "ตอง"
     },
 
@@ -25,7 +25,7 @@ const artworks = {
         poster: "",
         title: " Geometric Loop Motion Graphic",
         category: "MOTION",
-        concept: "A third motion concept",
+        concept: "A five-second grid-based motion graphic dividing the screen into six colorful panels of expressive geometric shapes. Using soft drop shadows for a layered paper-cut feel and bold color blocking across pastel and vibrant tones, the animation explores synchronized movement, rhythm, and playful visual storytelling.",
         artist: "ตาล"
     },
 
@@ -34,7 +34,7 @@ const artworks = {
         poster: "",
         title: "Multiple Visions (Building Projection Mapping)",
         category: "MOTION",
-        concept: "Motion design concept",
+        concept: "A twenty-second horizontal motion graphic piece following a glowing shooting star and a retro-inspired rocket across a starlit sky toward the title \"MULTIPLE VISIONS.\" Framed in a wide cinematic band against deep black, the animation blends playful cosmic imagery, directional momentum, and sleek typography to celebrate diverse creative perspectives.",
         artist: "ตาล"
     },
 
@@ -43,7 +43,7 @@ const artworks = {
         poster: "",
         title: "Fifth Motion Work",
         category: "MOTION",
-        concept: "Collaborative motion concept",
+        concept: "A twenty-second horizontal motion graphic piece capturing a dynamic transition from a banded planet and bold kinetic lettering into a blazing golden-orange glow and deep violet starfield. Framed in a wide horizontal band against pitch black, the animation pairs contrasting cosmic temperatures with layered particles and fluid motion.",
         artist: "ปอน"
     },
 
@@ -52,7 +52,7 @@ const artworks = {
         poster: "",
         title: "Sixth Motion Work",
         category: "MOTION",
-        concept: "Pinball motion concept",
+        concept: "A vertical motion graphic piece inspired by classic arcade pinball and futuristic circuit boards. Set against a deep indigo backdrop framed by glowing circuit lines, vibrant neon bumpers, flippers, and a bouncing green ball explore lively physics, rhythmic motion, and playful retro-futuristic energy.",
         artist: "ซุปเปอร์"
     },
 
@@ -61,7 +61,7 @@ const artworks = {
         poster: "",
         title: "Seventh Motion Work",
         category: "MOTION",
-        concept: "Cartoon motion concept",
+        concept: "A 59-second 2D narrative animation following a beret-wearing stick-figure cyclist pedaling a red bicycle up a winding road framed by layered green hills, bare trees, and a softly glowing sun. Combining perspective scaling, cast shadows, and minimalist character motion, the piece evokes quiet perseverance and the charm of everyday journeys.",
         artist: "ซุปเปอร์"
     },
 
@@ -70,7 +70,7 @@ const artworks = {
         poster: "",
         title: "Eighth Motion Work",
         category: "MOTION",
-        concept: "Creative motion concept",
+        concept: "A forty-second horizontal motion graphic piece showcasing the title \"MULTI DESIGN SPACE 2026\" in sleek, metallic sci-fi typography. Framed in a wide horizontal band against pitch black, the animation blends swirling cosmic mist, glowing orbs, and sparkling particles across a vibrant violet-and-blue space backdrop to celebrate futuristic multimedia design.",
         artist: "เมเม่"
     },
 
@@ -79,7 +79,7 @@ const artworks = {
         poster: "",
         title: "Ninth Motion Work",
         category: "MOTION",
-        concept: "Collaborative motion concept",
+        concept: "A twenty-second horizontal motion graphic piece pairing a flying saucer in an emerald-teal starfield with a glowing futuristic \"SEARCHING\" HUD panel featuring the CMM Applied Computer Science Multimedia emblem. Framed in a wide horizontal band against pitch black, the animation blends sci-fi interface design, spatial exploration, and digital brand identity.",
         artist: "เมเม่"
     }
 

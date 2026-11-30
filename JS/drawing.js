@@ -6,7 +6,7 @@ const artworks = {
         image: "../img/chon/drawing1.png",
         title: "First Artwork",
         category: "DRAWING",
-        concept: "inspiration and concept",
+        concept: "A playful chibi persona capturing the exact moment an idea strikes. Blending quirky expressions, bold lime-green highlights, and subtle starry textures against a soft pastel backdrop, this piece represents curiosity, humor, and the exciting start of a creative journey.",
         artist: "ชอน"
     },
 
@@ -14,7 +14,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw2.jpg",
         title: "Second Artwork",
         category: "DRAWING",
-        concept: "Another artwork concept",
+        concept: "A vibrant mural illustration depicting the seamless coexistence of modern transit and green spaces. Featuring elevated trains, lush pathways, and joyful community members under a bright sky, this piece envisions a sustainable, connected, and livable city for everyone.",
         artist: "ซันย่า"
     },
 
@@ -22,7 +22,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw3.jpg",
         title: "Third Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A foundational still life drawing exploring the interplay of light, shadow, and volume across basic geometric forms—a sphere, cube, and cone. Through careful pencil shading and tonal contrast, this study transforms flat shapes into three-dimensional structures, reflecting a strong commitment to core artistic fundamentals.",
         artist: "ซันย่า"
     },
 
@@ -30,7 +30,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw4.jpg",
         title: "Fourth Artwork",
         category: "DRAWING",
-        concept: "Innovative concept",
+        concept: "An observational still life drawing capturing the form, texture, and tonal contrast of an everyday canned item. Through controlled pencil shading, subtle metallic highlights, and bold value contrasts, this piece transforms a familiar household object into a detailed study of realism and perspective.",
         artist: "ซันย่า"
     },
 
@@ -38,7 +38,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw5.jpg",
         title: "Fifth Artwork",
         category: "DRAWING",
-        concept: "Unique concept",
+        concept: "A still life pencil drawing exploring natural curves, overlapping shapes, and contrasting textures through a bunch of bananas and grapes. By carefully rendering smooth tonal gradients alongside crisp highlights on each grape, this study captures the weight, depth, and organic beauty of natural subjects.",
         artist: "ซันย่า"
     },
 
@@ -46,7 +46,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw6.jpg",
         title: "Sixth Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A still life drawing examining the complex folds, sharp creases, and shifting light planes of draped material covering a container. By contrasting crisp highlights along the edges with deep shadows inside the recesses, this study captures structural tension, depth, and realistic surface texture.",
         artist: "ซันย่า"
     },
 
@@ -54,7 +54,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw7.jpg",
         title: "Seventh Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A color theory study exploring how different color palettes transform the mood of a single hibiscus pattern. By contrasting the bold, energetic primary colors in the upper panel with the earthy, harmonious secondary tones below, this piece demonstrates a strong understanding of color relationships and visual storytelling.",
         artist: "ซันย่า"
     },
 
@@ -62,7 +62,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw8.jpg",
         title: "Eighth Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A color and illustration study translating a real hibiscus scene into a curated palette and simplified botanical artwork. By sampling hues from natural light and foliage into a cohesive swatch bar, this piece bridges realistic observation with clean, stylized visual expression.",
         artist: "ซันย่า"
     },
 
@@ -70,7 +70,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw9.jpg",
         title: "Ninth Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A conceptual cartoon illustration highlighting the hidden dangers of using a smartphone near active roads. Pairing expressive character reactions, bold comic linework, and vivid contrasting colors, the piece turns a familiar everyday habit into a sharp visual wake-up call.",
         artist: "ซันย่า"
     },
 
@@ -78,7 +78,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw10.jpg",
         title: "Tenth Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A foundational twelve-part color wheel study mapping primary, secondary, and tertiary hues in a balanced circular layout. Through deliberate color mixing and clear labeling, this piece highlights an understanding of color progression, harmony, and visual order.",
         artist: "ซันย่า"
     },
 
@@ -86,7 +86,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw11.jpg",
         title: "Eleventh Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A whimsical night illustration capturing a sleepy character resting on a glowing crescent moon alongside little companions and stars. Layered clouds, deep cool tones, and warm golden accents come together to evoke calm, comfort, and peaceful imagination.",
         artist: "ซันย่า"
     },
 
@@ -94,7 +94,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw12.jpg",
         title: "Twelfth Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A monochromatic study exploring value progression and geometric rhythm within a single blue hue. By layering tonal frames around intersecting triangles and rectangular planes, this piece creates depth, balance, and visual movement through subtle shifts in tone.",
         artist: "ซันย่า"
     },
 
@@ -102,7 +102,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw13.jpg",
         title: "Thirteenth Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A playful character illustration capturing everyday quirks, music, and food cravings through a cow-hooded orange cat. Surrounded by starry purple tones, floating notes, and snack thoughts, this piece blends humor, charm, and lively daily storytelling.",
         artist: "ซันย่า"
     },
 
@@ -110,7 +110,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw14.jpg",
         title: "Fourteenth Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A whimsical mixed-media illustration depicting tiny caterpillar-like characters resting peacefully among vibrant leaves and delicate blooms. Combining layered painting with paper collage elements against intricate dark-green botanical patterns, this piece evokes warmth, growth, and imaginative storytelling.",
         artist: "ซันย่า"
     },
 
@@ -118,7 +118,7 @@ const artworks = {
         image: "../img/sunya/Drawing/draw15.jpg",
         title: "Fifteenth Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A digital painting exercise translating ten distinct real-world objects and materials onto uniform cylindrical forms. By adapting varied surface textures, highlights, and shadows onto consistent structures, this study demonstrates strong observational skills, material rendering, and creative form adaptation.",
         artist: "ซันย่า"
     },
 
@@ -126,7 +126,7 @@ const artworks = {
         image: "../img/sunya/Drawing/drawpic.jpg",
         title: "Sixteenth Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A playful group character illustration celebrating individuality, friendship, and shared joy. Using expressive hand-drawn linework and warm crayon-like textures, each pose and outfit captures a distinct personality while coming together as a lively, cohesive whole.",
         artist: "ซันย่า"
     },
 
@@ -134,7 +134,7 @@ const artworks = {
         image: "../img/tan/pic/drawing/Box.jpg",
         title: "Paper box and lid",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A still life pencil drawing exploring box perspective, spatial balance, and bold value contrast between a shaded container and a tilted lid. Accompanied by a quick structural thumbnail sketch, this study highlights foundational drafting and light-and-shadow control.",
         artist: "ตาล"
     },
 
@@ -142,7 +142,7 @@ const artworks = {
         image: "../img/tan/pic/drawing/Plate_Glass_Fork.jpg",
         title: "Tableware",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A minimalist still life drawing capturing a mug, fork, and dish arranged with calm balance and generous negative space. Subtle pencil shading, gentle tonal transitions, and soft cast shadows highlight everyday forms with quiet clarity.",
         artist: "ตาล"
     },
 
@@ -150,7 +150,7 @@ const artworks = {
         image: "../img/per/Drawing/3DGeometry.jpg",
         title: "Nineteenth Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A foundational still life drawing arranging a sphere, cube, cylinder, and cone across balanced spatial depth. Guided by a small layout thumbnail and directional pencil shading, this study highlights form clarity, tonal transitions, and grounded perspective.",
         artist: "ซุปเปอร์"
     },
 
@@ -158,7 +158,7 @@ const artworks = {
         image: "../img/per/Drawing/HousePerspective.jpg",
         title: "Twentieth Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A two-point perspective pencil drawing capturing a two-story house with a wrap-around porch set against a calm, open landscape. Clean structural lines, subtle roof shading, and distant hills come together to convey depth, balance, and quiet spatial clarity.",
         artist: "ซุปเปอร์"
     },
 
@@ -166,7 +166,7 @@ const artworks = {
         image: "../img/per/Drawing/Leaf.jpg",
         title: "Twenty-First Artwork",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A botanical pencil study pairing a richly shaded single leaf with a graceful, upward-curving stem and foliage. Balancing bold tonal contrast on the left with delicate organic movement on the right, this piece captures quiet growth and natural form.",
         artist: "ซุปเปอร์"
     },
 
@@ -174,7 +174,7 @@ const artworks = {
         image: "../img/meme/pic/draw1.jpg",
         title: "Geometric shapes",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A gentle geometric still life study layering a cube, cylinder, sphere, and cone into a balanced spatial composition. Soft pencil shading and subtle tonal transitions emphasize volume, overlapping depth, and quiet form clarity.",
         artist: "เมเม่"
     },
 
@@ -182,7 +182,7 @@ const artworks = {
         image: "../img/meme/pic/draw2.jpg",
         title: "Painting real",
         category: "DRAWING",
-        concept: "Creative inspiration",
+        concept: "A still life painting bringing together fruits, vegetables, a glossy dark bottle, and a white pyramid over draped green cloth on toned paper. Balanced highlights, rich textures, and clear spatial relationships unite varied forms into a cohesive composition.",
         artist: "เมเม่"
     }
 
