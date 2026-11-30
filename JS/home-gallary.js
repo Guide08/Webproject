@@ -1,4 +1,3 @@
-/* RANDOM CONTINUOUS GALLERY FOR HOME PAGE */
 (() => {
     const ALL_WORKS = [
         // DRAWING
@@ -33,7 +32,7 @@
         { type: "image", src: "../img/per/Photo/photo1.jpg", title: "Twelfth Artwork", category: "PHOTO", artist: "ซุปเปอร์", href: "../page/photodetail.html?id=12" },
         { type: "image", src: "../img/ham/photo1.png", title: "Fifteenth Artwork", category: "PHOTO", artist: "แฮม", href: "../page/photodetail.html?id=15" },
 
-        // MOTION
+        // MOTION (ไม่ autoplay/preload พร้อมกันตอนเปิดเว็บเพื่อลด bandwidth และ CPU)
         { type: "video", src: "../img/chon/motion.mp4", title: "First Motion Work", category: "MOTION", artist: "ชอน", href: "../page/motiondetail.html?id=01" },
         { type: "video", src: "../img/tan/pic/motion/motion1.mp4", title: "Third Motion Work", category: "MOTION", artist: "ตาล", href: "../page/motiondetail.html?id=03" },
         { type: "video", src: "../img/per/Motion/PINBALL.mp4", title: "Sixth Motion Work", category: "MOTION", artist: "ซุปเปอร์", href: "../page/motiondetail.html?id=06" },
@@ -49,10 +48,11 @@
         return arr;
     }
 
-    function createCardHTML(item) {
+    function createCardHTML(item, idx) {
+        const loadingAttr = idx < 4 ? 'loading="eager"' : 'loading="lazy"';
         const mediaHTML = item.type === "video"
-            ? `<video src="${item.src}" autoplay muted loop playsinline preload="none" onerror="this.closest('.gallery-box').style.display='none'"></video>`
-            : `<img src="${item.src}" alt="${item.title}" decoding="async" onerror="this.closest('.gallery-box').style.display='none'">`;
+            ? `<video src="${item.src}" muted loop playsinline preload="none" onerror="this.closest('.gallery-box').style.display='none'"></video>`
+            : `<img src="${item.src}" alt="${item.title}" width="400" height="250" ${loadingAttr} decoding="async" onerror="this.closest('.gallery-box').style.display='none'">`;
 
         return `
             <a href="${item.href}" class="gallery-box" title="${item.title} — ${item.artist}">
@@ -65,6 +65,25 @@
         `;
     }
 
+    function observeVideos() {
+        const videos = document.querySelectorAll(".gallery-box video");
+        if (!videos.length || !("IntersectionObserver" in window)) return;
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                const vid = entry.target;
+                if (entry.isIntersecting) {
+                    if (vid.preload === "none") vid.preload = "metadata";
+                    vid.play().catch(() => {});
+                } else {
+                    vid.pause();
+                }
+            });
+        }, { rootMargin: "120px" });
+
+        videos.forEach((v) => observer.observe(v));
+    }
+
     function renderGallery() {
         const topTrack = document.getElementById("galleryTrackTop");
         const bottomTrack = document.getElementById("galleryTrackBottom");
@@ -75,8 +94,9 @@
         const rowTopItems = shuffled.slice(0, mid);
         const rowBottomItems = shuffled.slice(mid);
 
-        topTrack.innerHTML = [...rowTopItems, ...rowTopItems].map(createCardHTML).join("");
-        bottomTrack.innerHTML = [...rowBottomItems, ...rowBottomItems].map(createCardHTML).join("");
+        topTrack.innerHTML = [...rowTopItems, ...rowTopItems].map((item, i) => createCardHTML(item, i)).join("");
+        bottomTrack.innerHTML = [...rowBottomItems, ...rowBottomItems].map((item, i) => createCardHTML(item, i + 4)).join("");
+        observeVideos();
     }
 
     if (document.readyState === "loading") {
