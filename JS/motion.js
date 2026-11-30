@@ -7,7 +7,7 @@ const artworks = {
         poster: "",
         title: "First Motion Work",
         category: "MOTION",
-        concept: "My inspiration and concept",
+        concept: "inspiration and concept",
         artist: "ชอน"
     },
 

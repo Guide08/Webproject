@@ -4,9 +4,9 @@ const artworks = {
 
     "01": {
         image: "../img/chon/photo1.jpg",
-        title: "My First Artwork",
+        title: "First Artwork",
         category: "GRAPHIC DESIGN",
-        concept: "My inspiration and concept",
+        concept: "inspiration and concept",
         artist: "ชอน"
     },
 

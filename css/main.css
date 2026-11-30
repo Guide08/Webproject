@@ -332,7 +332,9 @@ section {
         border-radius: 10px;
         cursor: pointer;
         position: relative;
-        z-index: 1001;
+        z-index: 1400;
+        flex-shrink: 0;
+        pointer-events: auto;
     }
 
     .hamburger-btn span {
@@ -341,6 +343,7 @@ section {
         background-color: #333333;
         border-radius: 2px;
         transition: 0.3s;
+        pointer-events: none;
     }
 
     .mobile-nav-overlay {
@@ -355,33 +358,37 @@ section {
         padding: 28px 20px;
         border-radius: 20px;
         background: linear-gradient(135deg, #E2FFFF 0%, #FCFCD4 100%);
+        box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
         flex-direction: column;
         justify-content: center;
         align-items: center;
         gap: 20px;
-        z-index: 1000;
+        z-index: 1350;
         opacity: 0;
         visibility: hidden;
+        pointer-events: none;
         transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
     }
 
     .mobile-nav-overlay.active {
         opacity: 1;
         visibility: visible;
+        pointer-events: auto;
         transform: translate(-50%, 0);
     }
 
     .mobile-nav-overlay a {
-        text-decoration: none;
-        color: #1a1a1a;
+        text-decoration: none !important;
+        color: #1a1a1a !important;
         font-size: 24px;
         font-weight: 700;
         text-transform: lowercase;
+        line-height: 1.25;
         transition: transform 0.2s ease, color 0.2s ease;
     }
 
     .mobile-nav-overlay a:hover {
-        color: #4f9aa8;
+        color: #4f9aa8 !important;
         transform: scale(1.05);
     }
 }
@@ -469,6 +476,7 @@ section {
     animation: fadeUp 0.8s ease both;
     animation-delay: 0.3s;
 }
+
 
 /* TRACKING EYES (EXACT CIRCLES) */
 
@@ -1111,6 +1119,7 @@ section {
     padding: 35px 20px 45px;
     border-top: 1px solid #ddd;
     background: linear-gradient(120deg, #fffafa, #fff 45%, #eaffff);
+    scroll-margin-top: 72px;
 }
 
 .trusted-title {
