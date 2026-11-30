@@ -42,13 +42,13 @@ body {
 
 /* NAVBAR */
 .work-navbar {
-    min-height: 63px;
-    padding: 10px 35px;
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #fff;
-    border-bottom: 1px solid #f4cbd4;
+    padding: clamp(14px, 2vw, 24px) clamp(20px, 4vw, 56px);
+    border-bottom: 1px solid #d7eef2;
+    background: #ffffff;
     position: sticky;
     top: 0;
     z-index: 1000;

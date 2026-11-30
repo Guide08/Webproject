@@ -42,20 +42,17 @@ section {
 /* NAVBAR */
 
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
     width: 100%;
-    min-height: 58px;
-    padding: 8px 18px;
-    background: #fff;
-    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: clamp(14px, 2vw, 24px) clamp(20px, 4vw, 56px);
+    border-bottom: 1px solid #d7eef2;
+    background: #ffffff;
     position: sticky;
     top: 0;
     z-index: 1000;
     backdrop-filter: blur(12px);
-    overflow: visible;
     transition: 0.3s ease;
 }
 
